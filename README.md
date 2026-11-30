@@ -22,7 +22,7 @@ SFTP and cloud storage, tunnels, web consoles, remote desktops and automations.
 
 **Requirements:** macOS 26 or later, Apple Silicon. Free for up to five servers, no account.
 
-The Android app requires Android 12 or later. To receive updates through Obtainium, add `https://github.com/kdanet/sshkipper-releases` as its source or use the [Obtainium link on the website](https://sshkipper.com/#downloads).
+The Android app requires Android 12 or later. To receive updates, choose **Add to Obtainium** on the website or add `https://github.com/kdanet/sshkipper-releases` as a source in Obtainium. [Downloads](https://sshkipper.com/#downloads)
 
 ## What’s in this repository
 
