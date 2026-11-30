@@ -104,6 +104,16 @@ html.light .th-l { display: inline-block !important; }
 .k-h2 { margin: 0; font-size: clamp(32px, 4vw, 50px); line-height: 1.05; letter-spacing: -.04em; font-weight: 700; }
 .k-h2-sub { margin: 14px 0 0; max-width: 680px; font-size: 18px; color: var(--ink2); }
 
+/* ---------- Android download ---------- */
+.k-android { width: min(1180px, calc(100% - 2 * var(--gutter))); margin: 48px auto 0; padding: clamp(24px, 3.2vw, 44px);
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 24px 40px;
+  background: var(--bg2); border: 1px solid var(--line); border-radius: 16px; }
+.k-android h2 { margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.1; letter-spacing: -.035em; }
+.k-android p { margin: 10px 0 0; max-width: 48ch; font-size: 16px; color: var(--ink2); }
+.k-android .k-ctas { margin: 0; justify-content: flex-start; }
+.k-android .k-btn .ms { color: inherit; }
+@media (max-width: 900px) { .k-android { grid-template-columns: minmax(0, 1fr); } }
+
 /* ---------- Before → after ---------- */
 .k-ba-wrap { max-width: 1240px; margin: 0 auto; padding: 160px var(--gutter) 0; }
 .k-bas { margin-top: 40px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
