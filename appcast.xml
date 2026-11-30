@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>SSHKipper updates</description>
     <language>en</language>
     <item>
+      <title>0.2.5</title>
+      <pubDate>Mon, 30 Nov 2026 14:05:08 GMT</pubDate>
+      <sparkle:version>3443</sparkle:version>
+      <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <description xml:lang="en"><![CDATA[<h3>SSHKipper for Android</h3>
+<ul><li>Connect through SSH bastions, use a terminal with tmux, transfer files over SFTP and open databases on your phone or foldable.</li><li>Pair your phone with SSHKipper on your Mac by scanning a QR code. Selected encrypted documents arrive on the phone with their servers and connection profiles.</li><li>Download the Android APK alongside the Mac app. To receive updates, choose <b>Add to Obtainium</b> in the <a href="https://sshkipper.com/#downloads">download section</a>.</li></ul>
+<h3>On the Mac</h3>
+<ul><li>Pausing or cancelling a server transfer stops its SSH channel promptly. Idle database service connections now close automatically.</li><li>The server security page can show listening ports on hosts without <code>ss</code> and read routing tables on routers.</li><li>Database edits distinguish SQLite text and numeric keys and PostgreSQL names that look identical but have different Unicode encodings.</li><li>Filtering large file lists and reading long logs keeps the Mac interface more responsive.</li></ul>
+<p><b>Requirements</b> — Android 12 or later, or macOS 26 or later on a Mac with Apple Silicon.</p>]]></description>
+      <description xml:lang="ru"><![CDATA[<h3>SSHKipper для Android</h3>
+<ul><li>С телефона или складного устройства можно подключаться через цепочки SSH-бастионов, работать в терминале с tmux, передавать файлы по SFTP и открывать базы данных.</li><li>Отсканируйте QR-код из SSHKipper на Mac, чтобы связать телефон с компьютером. Выбранные зашифрованные документы передаются на телефон вместе с серверами и профилями подключения.</li><li>APK для Android доступен рядом с версией для Mac. Чтобы получать обновления, нажмите <b>Add to Obtainium</b> в <a href="https://sshkipper.com/#downloads">разделе загрузки</a>.</li></ul>
+<h3>На Mac</h3>
+<ul><li>Пауза и отмена передачи между серверами сразу останавливают её SSH-канал. Служебные подключения к базам данных закрываются после простоя.</li><li>Страница безопасности сервера показывает слушающие порты на узлах без <code>ss</code> и читает таблицы маршрутизации на маршрутизаторах.</li><li>При редактировании данных SSHKipper различает числовые и текстовые ключи SQLite и имена PostgreSQL, которые выглядят одинаково, но записаны разными последовательностями Unicode.</li><li>При фильтрации больших каталогов и просмотре длинных журналов интерфейс Mac быстрее отвечает на действия.</li></ul>
+<p><b>Требования</b> — Android 12 и новее или Mac с Apple Silicon и macOS 26 и новее.</p>]]></description>
+      <enclosure url="https://github.com/kdanet/sshkipper-releases/releases/download/v0.2.5/SSHKipper.dmg" length="47733463" type="application/octet-stream" sparkle:edSignature="09lcoHi7txCOh3Nr7KSmDlIDL5o2e+18fDz337jRNxdi6d2AGGi1meYowUVxa2plFmQLvdaUV57qM/eUoUyrCg=="/>
+    </item>
+    <item>
       <title>0.2.4</title>
       <pubDate>Tue, 24 Nov 2026 22:54:53 GMT</pubDate>
       <sparkle:version>3310</sparkle:version>
@@ -156,6 +175,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: IrXTkRtRIPrJw0oc1c9UgUXepKoU5KQpQ65TPExwucfR9CkOnOq+modopxh3kvCFJZA+reZdvZCbV1aQj8IeAg==
-length: 37217
+edSignature: YyVra1LnVbeotW0u13kdFkbMOHTuaeinB8b/MyrEcs1YRPthFxZeo8Q/xXk/oKcdnDe5vIrW7y0+TOGMkEv5Ag==
+length: 41220
 -->
