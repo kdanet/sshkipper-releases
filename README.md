@@ -10,7 +10,7 @@ A native SSH manager for macOS and Android.</p>
 <p align="center">
   <a href="https://sshkipper.com">Website</a> ·
   <a href="https://github.com/kdanet/sshkipper-releases/releases/latest/download/SSHKipper.dmg">Download for macOS</a> ·
-  <a href="https://github.com/kdanet/sshkipper-releases/releases/latest/download/SSHKipper.apk">Download Android APK</a> ·
+  <a href="https://github.com/kdanet/sshkipper-releases/releases/latest/download/SSHKipper.apk">Download for Android</a> ·
   <a href="https://github.com/kdanet/sshkipper-releases/releases">Releases and what’s new</a> ·
   <a href="https://sshkipper.com/privacy/">Privacy</a>
 </p>
