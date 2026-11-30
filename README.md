@@ -5,11 +5,12 @@
 <h1 align="center">SSHKipper</h1>
 
 <p align="center"><b>Many servers. One helm.</b><br>
-A native SSH manager for macOS.</p>
+A native SSH manager for macOS and Android.</p>
 
 <p align="center">
   <a href="https://sshkipper.com">Website</a> ·
-  <a href="https://github.com/kdanet/sshkipper-releases/releases/latest/download/SSHKipper.dmg">Download</a> ·
+  <a href="https://github.com/kdanet/sshkipper-releases/releases/latest/download/SSHKipper.dmg">Download for macOS</a> ·
+  <a href="https://github.com/kdanet/sshkipper-releases/releases/latest/download/SSHKipper.apk">Download Android APK</a> ·
   <a href="https://github.com/kdanet/sshkipper-releases/releases">Releases and what’s new</a> ·
   <a href="https://sshkipper.com/privacy/">Privacy</a>
 </p>
@@ -21,6 +22,8 @@ SFTP and cloud storage, tunnels, web consoles, remote desktops and automations.
 
 **Requirements:** macOS 26 or later, Apple Silicon. Free for up to five servers, no account.
 
+The Android app requires Android 12 or later. To receive updates through Obtainium, add `https://github.com/kdanet/sshkipper-releases` as its source or use the [Obtainium link on the website](https://sshkipper.com/#downloads).
+
 ## What’s in this repository
 
 | Path | What it is |
@@ -29,7 +32,7 @@ SFTP and cloud storage, tunnels, web consoles, remote desktops and automations.
 | `assets/` | Stylesheets, scripts, fonts (served from the site — no third-party requests), icons and link previews |
 | `appcast.xml` | The Sparkle update feed the app reads |
 | `en/`, `buy/` | Redirects from old addresses |
-| [Releases](https://github.com/kdanet/sshkipper-releases/releases) | `SSHKipper.dmg` for each version, signed with Developer ID and notarized by Apple |
+| [Releases](https://github.com/kdanet/sshkipper-releases/releases) | `SSHKipper.dmg` for Mac, signed with Developer ID and notarized by Apple, and the signed `SSHKipper.apk` for Android |
 
 The pages are **generated** by `scripts/site/gen.py` in the app’s repository — don’t edit the HTML by hand; change the
 generator and run it again. The app’s source code is closed.
