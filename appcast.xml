@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>SSHKipper updates</description>
     <language>en</language>
     <item>
+      <title>0.2.7</title>
+      <pubDate>Thu, 03 Dec 2026 13:38:44 GMT</pubDate>
+      <sparkle:version>3457</sparkle:version>
+      <sparkle:shortVersionString>0.2.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <description xml:lang="en"><![CDATA[<h3>On the Mac</h3>
+<ul><li><b>Update available button.</b> When a new version comes out, a button with its number, such as “⬇ 0.2.8”, appears in the toolbar to the right of the search field. Clicking it opens the update window. The button stays after Remind Me Later and goes away once the update is installed.</li></ul>
+<h3>On Android</h3>
+<ul><li>No changes; the version moves together with the Mac app.</li></ul>
+<p><b>Requirements</b> — Android 12 or later, or macOS 26 or later on a Mac with Apple Silicon.</p>]]></description>
+      <description xml:lang="ru"><![CDATA[<h3>На Mac</h3>
+<ul><li><b>Кнопка «Доступно обновление».</b> Когда выходит новая версия, справа от поля поиска в панели инструментов появляется кнопка с её номером, например «⬇ 0.2.8». Щелчок открывает окно обновления. Кнопка остаётся после «Напомнить позже» и пропадает, когда обновление установлено.</li></ul>
+<h3>На Android</h3>
+<ul><li>Изменений нет, версия поднята вместе с Mac.</li></ul>
+<p><b>Требования</b> — Android 12 и новее или Mac с Apple Silicon и macOS 26 и новее.</p>]]></description>
+      <enclosure url="https://github.com/kdanet/sshkipper-releases/releases/download/v0.2.7/SSHKipper.dmg" length="47919697" type="application/octet-stream" sparkle:edSignature="3mWP2TkS0SbCXh5QEpGbkGbJ2fVBWVzI4reOWdR1Y+7wMykejolcAty1+FBDFIB7h9+W1qUgzRJe3K2XnXqvCA=="/>
+    </item>
+    <item>
       <title>0.2.6</title>
       <pubDate>Thu, 03 Dec 2026 10:40:47 GMT</pubDate>
       <sparkle:version>3453</sparkle:version>
@@ -196,6 +215,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Z8X9jnZlaRWJR34KWrr4TJjc6HwUibaGNVe3C6ZJvLTys+pUUsLNNKWDlnxMcZjoO9CfWVsa8626FWDC7P25Aw==
-length: 46504
+edSignature: FrR1XLFTmZnvWa5wEcPU7YiodxpVb7ols8xR+AcpJhF76QATB3CYDCj1teBkhwM1P9Mnt/Azu2Jy7xhhkRjeCA==
+length: 48557
 -->
