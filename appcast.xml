@@ -7,6 +7,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>SSHKipper updates</description>
     <language>en</language>
     <item>
+      <title>0.2.6</title>
+      <pubDate>Thu, 03 Dec 2026 10:40:47 GMT</pubDate>
+      <sparkle:version>3453</sparkle:version>
+      <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <description xml:lang="en"><![CDATA[<h3>On the Mac</h3>
+<ul><li><b>Secret notes.</b> Access ▸ Secret Note keeps text in the encrypted document. The text stays hidden until you choose Show (Touch ID or your Mac password). After Copy, the clipboard is cleared in a minute. The AI agent sees only the note's name, and its text is masked in the agent's answers.</li><li><b>Accounts inside a site.</b> A login saved from a web page's form is created inside that page in the tree. You can drag an existing account onto the page. Deleting the page names its accounts and notes, and ⌘Z brings everything back.</li><li>At the Full Access level the agent no longer asks before a script reads <code>$HOME/.ssh/authorized_keys</code>, <code>known_hosts</code> or <code>config</code>: these files are judged the same way as <code>~/.ssh/…</code>.</li><li>Security review fixes: the agent's terminal access is checked again after approval, the Nextcloud sign-in stays on its address, backup rotation deletes only objects with an upload marker signed by this Mac, and ClickHouse results are capped in columns and cells.</li></ul>
+<h3>On Android</h3>
+<ul><li>SSH host keys are pinned to the document and the bastion chain. On the first connection after the update, an older shared key is shown for confirmation again.</li><li>Before importing shared files, the app asks for consent and checks the file size, the batch size and free space.</li><li>ClickHouse results are capped in columns and cells.</li></ul>
+<p><b>Compatibility</b> — version 0.2.5 and earlier show accounts and notes kept inside a page next to the page.</p>
+<p><b>Requirements</b> — Android 12 or later, or macOS 26 or later on a Mac with Apple Silicon.</p>]]></description>
+      <description xml:lang="ru"><![CDATA[<h3>На Mac</h3>
+<ul><li><b>Секретные заметки.</b> «Доступ ▸ Секретная заметка» хранит текст в зашифрованном документе. Текст скрыт до «Показать» (Touch ID или пароль Mac). После «Скопировать» буфер очищается через минуту. AI-агент видит только имя заметки, а сам текст в ответах агента маскируется.</li><li><b>Учётные записи внутри сайта.</b> Логин, сохранённый из формы веб-страницы, создаётся внутри этой страницы в дереве. Готовую учётную запись можно перетащить на страницу. Удаление страницы называет её учётные записи и заметки, ⌘Z возвращает всё.</li><li>На уровне «Полный доступ» агент больше не спрашивает разрешения, если скрипт читает <code>$HOME/.ssh/authorized_keys</code>, <code>known_hosts</code> или <code>config</code>: эти файлы проверяются так же, как <code>~/.ssh/…</code>.</li><li>Исправлены находки проверки безопасности: доступ агента к терминалу перепроверяется после подтверждения, вход в Nextcloud не уходит на другой адрес, ротация копий удаляет только объекты с меткой выгрузки, подписанной этим Mac, а результаты ClickHouse ограничены по числу столбцов и ячеек.</li></ul>
+<h3>На Android</h3>
+<ul><li>Ключи SSH-серверов закрепляются за документом и цепочкой бастионов. При первом подключении после обновления старый общий ключ показывается для повторного подтверждения.</li><li>Перед импортом присланных файлов приложение спрашивает согласие и проверяет размер файла, пачки и свободное место.</li><li>Результаты ClickHouse ограничены по числу столбцов и ячеек.</li></ul>
+<p><b>Совместимость</b> — учётные записи и заметки внутри страницы версия 0.2.5 и старше покажет рядом со страницей.</p>
+<p><b>Требования</b> — Android 12 и новее или Mac с Apple Silicon и macOS 26 и новее.</p>]]></description>
+      <enclosure url="https://github.com/kdanet/sshkipper-releases/releases/download/v0.2.6/SSHKipper.dmg" length="47915555" type="application/octet-stream" sparkle:edSignature="Qevj360JOgaQJ+LaHACuP5/ovGMuRGVd1yMwqzyO2iXv7+dyAt0AzQKhHh0lTcXBNPhoS16MNHPW7jcnmiP3BA=="/>
+    </item>
+    <item>
       <title>0.2.5</title>
       <pubDate>Mon, 30 Nov 2026 14:05:08 GMT</pubDate>
       <sparkle:version>3443</sparkle:version>
@@ -175,6 +196,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YyVra1LnVbeotW0u13kdFkbMOHTuaeinB8b/MyrEcs1YRPthFxZeo8Q/xXk/oKcdnDe5vIrW7y0+TOGMkEv5Ag==
-length: 41220
+edSignature: Z8X9jnZlaRWJR34KWrr4TJjc6HwUibaGNVe3C6ZJvLTys+pUUsLNNKWDlnxMcZjoO9CfWVsa8626FWDC7P25Aw==
+length: 46504
 -->
