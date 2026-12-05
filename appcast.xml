@@ -7,6 +7,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>SSHKipper updates</description>
     <language>en</language>
     <item>
+      <title>0.2.8</title>
+      <pubDate>Sat, 05 Dec 2026 09:19:20 GMT</pubDate>
+      <sparkle:version>3573</sparkle:version>
+      <sparkle:shortVersionString>0.2.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <description xml:lang="en"><![CDATA[<h3>On the Mac and Android</h3>
+<ul><li><b>Mac remote.</b> Your phone connects to SSHKipper running on your Mac and sees its tabs and AI chat. The Mac's terminals open on the phone as live copies, you can write in the chat, and approve an agent's request from the phone (with biometrics). Each phone has its own mode: off, view only or control; turning control on is confirmed with the owner's Touch ID. Set it up in Settings → Phones on the Mac.</li><li>A server name that isn't in DNS is named as such instead of a generic connection error.</li></ul>
+<h3>On the Mac</h3>
+<ul><li><b>Connection to this Mac.</b> An ordinary SSH connection to the Mac itself: on the phone and other Macs it opens over SSH, on this Mac as its own terminal. Name, user, address and the Tailscale profile are filled in for you.</li><li><b>Last session's tabs.</b> After a relaunch and unlocking the document, the app offers to bring back the previous session's terminals, databases, services, files and diagrams — “Restore N tabs” or “No thanks”.</li><li><b>Remote desktops.</b> VNC: VeNCrypt encryption (TLS and X.509), H.264 video with a fallback to Tight, UTF-8 clipboard, the server's pointer, and a frozen session is ended instead of showing a stale picture. RDP: the node's picture settings (colour depth, H.264, follow the tab's size), real traffic figures, clear reasons for a disconnect, reconnects, ⌘C without interrupting a terminal program, View Only switched live.</li><li><b>Agent access is one choice.</b> In the connection and folder card, “Agent access to this connection” replaces two separate pickers. At Full Access the agent asks nothing, automations included; Touch ID before typing a stored password is now a separate switch in Settings → Security → AI Panel, and it can only be turned off with Touch ID. Rarely used AI panel settings moved under Advanced.</li><li>The database header moved into its tab row. Diagrams and automations open at 100 %.</li></ul>
+<h3>On Android</h3>
+<ul><li><b>Mac remote</b> — the Mac card as the first row of the server list, a screen with the Mac's tabs and chat.</li><li><b>Remote desktops.</b> H.264 video through the hardware decoder, Tight with JPEG quality and a frame cap (⋮ → Picture…), Hextile, the server's pointer. For Sill, set the Mac's resolution, bitrate and frame limit right from the phone. A terminal's copy goes to the desktop by itself; a password manager's clipboard only with Send Clipboard.</li><li><b>Refreshed interface</b> after a review of every screen: foldables in all four postures, large text, dark theme, forms, settings, services, databases, storage.</li><li>The tab's buttons can sit above the keys, not only in Flex Mode (Settings → Terminal → Tab buttons).</li></ul>
+<p><b>Requirements</b> — Android 12 or later, or macOS 26 or later on a Mac with Apple Silicon.</p>]]></description>
+      <description xml:lang="ru"><![CDATA[<h3>На Mac и Android</h3>
+<ul><li><b>Пульт Mac.</b> Телефон подключается к работающему SSHKipper на Mac и видит его вкладки и AI-чат. Терминалы Mac открываются на телефоне живой копией, в чат можно писать, а запрос агента — разрешить с телефона (с биометрией). Режим у каждого телефона свой: выключен, только смотреть или управлять; включение управления подтверждается Touch ID владельца. Настройка — «Настройки → Телефоны» на Mac.</li><li>Имя сервера, которого нет в DNS, называется прямо, а не общей ошибкой подключения.</li></ul>
+<h3>На Mac</h3>
+<ul><li><b>Подключение к этому Mac.</b> Обычное SSH-подключение к самому Mac: на телефоне и других Mac оно открывается по SSH, а на этом Mac — как его терминал. Имя, пользователь, адрес и профиль Tailscale подставляются сами.</li><li><b>Вкладки прошлого раза.</b> После перезапуска и разблокировки документа приложение предлагает вернуть терминалы, базы, службы, файлы и схемы прошлого сеанса — «Вернуть N вкладок» или «Не нужно».</li><li><b>Удалённые рабочие столы.</b> VNC: шифрование VeNCrypt (TLS и X.509), видео H.264 с переходом на Tight, буфер обмена в UTF-8, курсор сервера, завершение зависшего сеанса вместо замёрзшей картинки. RDP: настройки картинки узла (глубина цвета, H.264, размер по вкладке), реальный трафик, понятные причины отключения, переподключение, ⌘C без прерывания программы в терминале, «Только просмотр» на лету.</li><li><b>Доступ агента — один выбор.</b> В карточке подключения и папки «Доступ агента к этому подключению» заменяет два отдельных переключателя. На уровне «Полный доступ» агент ничего не спрашивает, в том числе в автоматизациях; Touch ID перед вводом сохранённого пароля теперь включается отдельно в «Настройки → Безопасность → AI-панель», а выключить его можно только с Touch ID. Редкие настройки AI-панели собраны в «Дополнительно».</li><li>Шапка базы данных перенесена в ряд её вкладок. Схемы и автоматизации открываются в масштабе 100 %.</li></ul>
+<h3>На Android</h3>
+<ul><li><b>Пульт Mac</b> — карточка Mac первой строкой списка серверов, экран с вкладками и чатом Mac.</li><li><b>Рабочие столы.</b> Видео H.264 через аппаратный декодер, Tight с выбором качества JPEG и лимитом кадров («⋮ → Картинка…»), Hextile, курсор сервера. Для Sill — разрешение, битрейт и лимит кадров на Mac прямо с телефона. Копирование из терминала само уходит на рабочий стол, буфер менеджера паролей — только по «Отправить буфер».</li><li><b>Обновлённый интерфейс</b> по итогам ревью всех экранов: раскладные в четырёх положениях, крупный шрифт, тёмная тема, формы, настройки, службы, базы, хранилища.</li><li>Кнопки вкладки можно поставить над клавишами, не только в режиме Flex («Настройки → Терминал → Кнопки вкладки»).</li></ul>
+<p><b>Требования</b> — Android 12 и новее или Mac с Apple Silicon и macOS 26 и новее.</p>]]></description>
+      <enclosure url="https://github.com/kdanet/sshkipper-releases/releases/download/v0.2.8/SSHKipper.dmg" length="48466544" type="application/octet-stream" sparkle:edSignature="F2LTyN4MSboISh8vS1Qu3xewJDV9EXK3sEQk29Qc1tJyfYfbx+SD0qgltOmwxorI5Q2t5yDL/aa49yN76kzeCw=="/>
+    </item>
+    <item>
       <title>0.2.7</title>
       <pubDate>Thu, 03 Dec 2026 13:38:44 GMT</pubDate>
       <sparkle:version>3457</sparkle:version>
@@ -215,6 +238,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FrR1XLFTmZnvWa5wEcPU7YiodxpVb7ols8xR+AcpJhF76QATB3CYDCj1teBkhwM1P9Mnt/Azu2Jy7xhhkRjeCA==
-length: 48557
+edSignature: AI2WOfmj8zGunV3e6/aef3AbSSFI1Yo9zPBB3NDX1oPT3ewb6xPj35lc9SNFDu0c/RUqGrW8uKq8k71LS//uCw==
+length: 56892
 -->
