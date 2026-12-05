@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>SSHKipper updates</description>
     <language>en</language>
     <item>
+      <title>0.2.9</title>
+      <pubDate>Sat, 05 Dec 2026 11:22:16 GMT</pubDate>
+      <sparkle:version>3577</sparkle:version>
+      <sparkle:shortVersionString>0.2.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <description xml:lang="en"><![CDATA[<h3>On Android</h3>
+<ul><li><b>Connect a Mac no longer closes the app.</b> In the published 0.2.5–0.2.8 builds the app crashed right after the permission prompt, when the QR scanner was about to open. Google's scanner now opens and pairing with a Mac works.</li></ul>
+<h3>On the Mac</h3>
+<ul><li>No changes; the version moves together with the Android app.</li></ul>
+<p><b>Requirements</b> — Android 12 or later, or macOS 26 or later on a Mac with Apple Silicon.</p>]]></description>
+      <description xml:lang="ru"><![CDATA[<h3>На Android</h3>
+<ul><li><b>«Подключить Mac» больше не закрывает приложение.</b> В опубликованных сборках 0.2.5–0.2.8 приложение падало сразу после запроса разрешений, когда открывался сканер QR. Теперь открывается сканер Google и сопряжение с Mac работает.</li></ul>
+<h3>На Mac</h3>
+<ul><li>Изменений нет, версия поднята вместе с Android.</li></ul>
+<p><b>Требования</b> — Android 12 и новее или Mac с Apple Silicon и macOS 26 и новее.</p>]]></description>
+      <enclosure url="https://github.com/kdanet/sshkipper-releases/releases/download/v0.2.9/SSHKipper.dmg" length="48466308" type="application/octet-stream" sparkle:edSignature="4IBIZQ3AATGz6pOPmxEBTef+vrRVAZiG6c5b+9tsGbfGJuaieBLis7ayzDAdsV6gMAtDIEPJIef/0bw/swqyBw=="/>
+    </item>
+    <item>
       <title>0.2.8</title>
       <pubDate>Sat, 05 Dec 2026 09:19:20 GMT</pubDate>
       <sparkle:version>3573</sparkle:version>
@@ -238,6 +257,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: AI2WOfmj8zGunV3e6/aef3AbSSFI1Yo9zPBB3NDX1oPT3ewb6xPj35lc9SNFDu0c/RUqGrW8uKq8k71LS//uCw==
-length: 56892
+edSignature: pVyuB0J0vZqFOA2cacIvaD2LUiKNohRXz6aqfvpbn2we2G5l/8ymuswTCLsOu8DfduRiGBsyEWU7P2UQzZOQBQ==
+length: 58796
 -->
