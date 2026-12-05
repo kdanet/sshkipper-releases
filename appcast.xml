@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>SSHKipper updates</description>
     <language>en</language>
     <item>
+      <title>0.3.0</title>
+      <pubDate>Sat, 05 Dec 2026 22:19:17 GMT</pubDate>
+      <sparkle:version>3591</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <description xml:lang="en"><![CDATA[<h3>On the Mac</h3>
+<ul><li><b>The Agents mode in the sidebar</b> (⌃⌘3, the third segment with herdr's mark). It shows Claude Code, Codex and other agents running in herdr-core on your servers and on this Mac: a tree of machine › folder › agent, and on top «Waiting for you» — agents that asked a question. States update by themselves.</li><li><b>The agent's tab.</b> Watch shows the agent's screen, updated by itself; Control (⌘↩) is the live terminal: the keyboard and the pane's size go to the agent. A question can be answered with an option's button.</li><li><b>The Agents (herdr) service in a connection's card</b> (Services): Automatic / On / Off, the herdr session and path. After a login SSHKipper checks whether the server has herdr; if not, «Install herdr-core…» shows the exact command and runs it only on your button.</li><li>Agents are read over a session already open or a login that needs nobody. A login that needs a 2FA code or a new host key shows «login needed» with a Log in button; no windows open by themselves. When the mode opens, at most four machines log in at once.</li><li>Each machine's last agents are kept on this Mac, encrypted with the document's key: the mode opens with them at once, and a machine out of reach shows them dimmed, with the time they were seen.</li><li>Fixed: a command in a container (services in a container, server automations) sometimes waited out its whole time limit after it had already finished.</li></ul>
+<h3>On Android</h3>
+<ul><li>No changes; the version moves together with the Mac app.</li></ul>
+<p><b>Requirements</b> — Android 12 or later, or macOS 26 or later on a Mac with Apple Silicon.</p>]]></description>
+      <description xml:lang="ru"><![CDATA[<h3>На Mac</h3>
+<ul><li><b>Режим «Агенты» в боковой панели</b> (⌃⌘3, третий сегмент со знаком herdr). Показывает Claude Code, Codex и других агентов, которые работают в herdr-core на ваших серверах и на этом Mac: дерево «машина › папка › агент» и сверху «Ждут вас» — агенты, которые задали вопрос. Состояния обновляются сами.</li><li><b>Вкладка агента.</b> «Смотреть» — экран агента, обновляется сам; «Управлять» (⌘↩) — живой терминал: клавиатура и размер панели уходят агенту. На вопрос агента можно ответить кнопкой варианта.</li><li><b>Служба «Агенты (herdr)» в карточке подключения</b> (раздел «Службы»): «Автоматически / Включена / Выключена», сессия и путь к herdr. После входа на сервер SSHKipper сам проверяет, есть ли там herdr; не найден — «Установить herdr-core…» показывает точную команду и запускает её только по вашей кнопке.</li><li>Агенты читаются по уже открытой сессии или входу без человека. Если для входа нужен код 2FA или новый ключ сервера, машина показывает «нужен вход» с кнопкой «Войти», окна сами не открываются. При открытии режима одновременно входят не больше 4 машин.</li><li>Последние агенты каждой машины хранятся на этом Mac, зашифрованные ключом документа: режим открывается с ними сразу, а машина без связи показывает их приглушёнными, с временем снимка.</li><li>Исправлено: команда в контейнере (службы в контейнере, автоматизации на сервере) иногда ждала до конца своего лимита времени, хотя уже закончилась.</li></ul>
+<h3>На Android</h3>
+<ul><li>Изменений нет, версия поднята вместе с Mac.</li></ul>
+<p><b>Требования</b> — Android 12 и новее или Mac с Apple Silicon и macOS 26 и новее.</p>]]></description>
+      <enclosure url="https://github.com/kdanet/sshkipper-releases/releases/download/v0.3.0/SSHKipper.dmg" length="48616970" type="application/octet-stream" sparkle:edSignature="5nJ/OuJSLjYJ8W3G0bIrSErCkiUGvJr112Szwqe3Su2zvjJm5SF7DpRG3/HDd0zxps63xVlifQxy/H9KUo1JDg=="/>
+    </item>
+    <item>
       <title>0.2.9</title>
       <pubDate>Sat, 05 Dec 2026 11:22:16 GMT</pubDate>
       <sparkle:version>3577</sparkle:version>
@@ -257,6 +276,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: pVyuB0J0vZqFOA2cacIvaD2LUiKNohRXz6aqfvpbn2we2G5l/8ymuswTCLsOu8DfduRiGBsyEWU7P2UQzZOQBQ==
-length: 58796
+edSignature: JxkEE3FukMYo/LjcUHi8QctAlK3iAYz8+WKBYa0UgeUuFOytIg+I8ePGEAmrkrm8kKCTGGmkS7zMi8cLuIbZAg==
+length: 63978
 -->
