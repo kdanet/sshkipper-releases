@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>SSHKipper updates</description>
     <language>en</language>
     <item>
+      <title>0.3.1</title>
+      <pubDate>Sun, 06 Dec 2026 05:02:59 GMT</pubDate>
+      <sparkle:version>3598</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <description xml:lang="en"><![CDATA[<h3>On the Mac</h3>
+<ul><li><b>A new agent from the Agents mode</b>, as in herdr, with no commands to remember. A machine's «+» opens the New agent sheet: the program (Claude Code, Codex, Gemini CLI or your own command), the folder on that machine and a name if you want one. A folder's «+» starts one more of that folder's agent there at once and opens its tab. The row's menu has «Another &lt;program&gt; in “folder”» and «New Agent…».</li><li>The agent starts in your login shell on the machine, so programs from nvm and <code>~/.local/bin</code> are found. SSHKipper checks the folder first. If the program ends at once, a window shows its exit code and last lines of output, and «Edit…» opens the sheet.</li><li><b>herdr spaces.</b> The tree's folders are herdr spaces. Agents started from SSHKipper go into a space: the folder's own, or a new one for a new folder. The herdr window and phone see them there too. A space with only a shell so far is shown in the tree too, and «+» starts an agent in it.</li><li>If the link to the machine drops right after the start, SSHKipper does not offer to start the agent a second time: it is already running. Calls to herdr have a time limit, so a silent machine does not hold the sheet. Your own command is kept on this Mac in plain text, so don't put keys or passwords in it.</li><li>Codex starts as <code>codex --no-daemon</code>, as herdr starts it, so later sessions don't take the first one's identity.</li></ul>
+<h3>On Android</h3>
+<ul><li>No changes; the version moves together with the Mac app.</li></ul>
+<p><b>Requirements</b> — Android 12 or later, or macOS 26 or later on a Mac with Apple Silicon.</p>]]></description>
+      <description xml:lang="ru"><![CDATA[<h3>На Mac</h3>
+<ul><li><b>Новый агент из режима «Агенты»</b> — как в herdr, без команд наизусть. «+» у машины открывает лист «Новый агент»: программа (Claude Code, Codex, Gemini CLI или своя команда), папка на машине и название, если нужно. «+» у папки сразу запускает в ней ещё одного агента этой папки и открывает его вкладку. В меню строки — «Ещё &lt;программа&gt; в «папка»» и «Новый агент…».</li><li>Агент запускается в вашей оболочке входа на машине, поэтому программы из nvm и <code>~/.local/bin</code> находятся. Папку SSHKipper проверяет заранее. Если программа сразу завершилась, окно покажет код выхода и последние строки вывода, а «Изменить…» откроет лист.</li><li><b>Пространства herdr.</b> Папки дерева — пространства herdr. Агенты из SSHKipper попадают в пространство: в папку, где оно уже есть, или в новое для новой папки. Окно herdr и телефон видят их там же. Пространство, где пока только оболочка, тоже показано в дереве, и в нём можно запустить агента через «+».</li><li>Если связь с машиной пропала сразу после запуска, SSHKipper не предлагает запустить агента второй раз: он уже работает. У вызовов herdr есть срок, поэтому молчащая машина не держит лист. Своя команда хранится на этом Mac открытым текстом, поэтому не пишите в неё ключи и пароли.</li><li>Codex запускается как <code>codex --no-daemon</code>, как его запускает herdr: так следующие сессии не берут личность первой.</li></ul>
+<h3>На Android</h3>
+<ul><li>Изменений нет, версия поднята вместе с Mac.</li></ul>
+<p><b>Требования</b> — Android 12 и новее или Mac с Apple Silicon и macOS 26 и новее.</p>]]></description>
+      <enclosure url="https://github.com/kdanet/sshkipper-releases/releases/download/v0.3.1/SSHKipper.dmg" length="48908283" type="application/octet-stream" sparkle:edSignature="7ToTK6+l9J0GYpuR7JLq/CAcwR+X6KquZAnqefoHQ0hqG6Qz1NKuTfS365uGypQIalapLEcppSCTRYYgoLb4BQ=="/>
+    </item>
+    <item>
       <title>0.3.0</title>
       <pubDate>Sat, 05 Dec 2026 22:19:17 GMT</pubDate>
       <sparkle:version>3591</sparkle:version>
@@ -276,6 +295,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: JxkEE3FukMYo/LjcUHi8QctAlK3iAYz8+WKBYa0UgeUuFOytIg+I8ePGEAmrkrm8kKCTGGmkS7zMi8cLuIbZAg==
-length: 63978
+edSignature: gRv4uQAI5K5bxM2X38XykG/XtTjcYnou3Z1s65UjN+vSk1uVP78Elwka2QRXKAq6J+cFCS0sApwE8OEyizeuBg==
+length: 69004
 -->
