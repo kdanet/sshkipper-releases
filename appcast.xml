@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>SSHKipper updates</description>
     <language>en</language>
     <item>
+      <title>0.3.2</title>
+      <pubDate>Mon, 07 Dec 2026 07:53:09 GMT</pubDate>
+      <sparkle:version>3611</sparkle:version>
+      <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <description xml:lang="en"><![CDATA[<h3>On the Mac</h3>
+<ul><li><b>The Agents mode as the herdr app.</b> A machine picker at the bottom of the sidebar, its spaces above it. The chosen space is the window's tab bar: its terminals and agents as tabs, and the bar's «+» opens a terminal, an agent or a new space. The window's own tabs come back when you leave the mode.</li><li><b>Agents inside their spaces</b>, like sessions under projects in Codex: a space opens with its triangle and its agents are under it. Folded spaces are remembered, and a folded one with a waiting agent shows «N waiting». Clicking an agent opens its space and its tab. The «+» on a space's row under the pointer is the same menu as on the bar. An agent's title in the list leaves out the space's name if the agent added it.</li><li><b>A space is a workspace.</b> A space's «+» has Files (this Mac and the machine side by side, the space's folder on the right), Server Services and Browser. Tabs opened in a space stay on its bar and come back after a lock and a restart.</li><li><b>A space's browser</b> opens empty, with the cursor in the address bar. In a server's space everything goes through that server, so <code>localhost:3000</code> is the server's port. In this Mac's spaces pages open directly. The tab is named after the page.</li><li><b>A new space asks nothing</b>: the «+» over the spaces opens a terminal in the home folder in a new space at once.</li><li><b>End an agent or a space</b>: right-click a row → «End…» or «End space…», after a question. The herdr terminals end and leave the list; their history stays in herdr. Closing a tab still doesn't end the terminal.</li><li>In the connections tree, a server with herdr has a «herdr» row with its agents by space.</li><li>In English, the button that ends a tmux session now says «End», not «Quit».</li></ul>
+<h3>On Android</h3>
+<ul><li>No changes; the version moves together with the Mac app.</li></ul>
+<p><b>Requirements</b> — Android 12 or later, or macOS 26 or later on a Mac with Apple Silicon.</p>]]></description>
+      <description xml:lang="ru"><![CDATA[<h3>На Mac</h3>
+<ul><li><b>Режим «Агенты» как приложение herdr.</b> Внизу боковой панели — выбор машины, над ним её пространства. Выбранное пространство — полоса вкладок окна: его терминалы и агенты вкладками, «+» на полосе открывает терминал, агента или новое пространство. Свои вкладки окна возвращаются, когда выходите из режима.</li><li><b>Агенты внутри пространств</b>, как сессии под проектами в Codex: пространство раскрывается треугольником, под ним его агенты. Свёрнутые помнятся, у свёрнутого с ждущим агентом видно «N ждёт». Щелчок по агенту открывает его пространство и вкладку. «+» на строке пространства под указателем — то же меню, что на полосе. В заголовке агента в списке нет имени пространства, если агент его дописал.</li><li><b>Пространство — рабочее место.</b> В «+» пространства есть «Файлы» (этот Mac и машина рядом, справа — папка пространства), «Службы сервера» и «Браузер». Вкладки, открытые в пространстве, остаются на его полосе и возвращаются после блокировки и перезапуска.</li><li><b>Браузер пространства</b> открывается пустым, с курсором в строке адреса. В пространстве сервера всё идёт через этот сервер, поэтому <code>localhost:3000</code> — это порт сервера. В пространстве этого Mac страницы открываются напрямую. Вкладка зовётся заголовком страницы.</li><li><b>Новое пространство без вопросов</b>: «+» над пространствами сразу открывает терминал в домашней папке в новом пространстве.</li><li><b>Завершить агента или пространство</b>: правый щелчок по строке → «Завершить…» или «Завершить пространство…», после вопроса. Терминалы herdr завершаются и уходят из списка, история остаётся в herdr. Закрытие вкладки, как и раньше, терминал не завершает.</li><li>В дереве подключений у сервера с herdr — строка «herdr» с агентами по пространствам.</li><li>В английском интерфейсе кнопка завершения сессии tmux теперь «End», а не «Quit».</li></ul>
+<h3>На Android</h3>
+<ul><li>Изменений нет, версия поднята вместе с Mac.</li></ul>
+<p><b>Требования</b> — Android 12 и новее или Mac с Apple Silicon и macOS 26 и новее.</p>]]></description>
+      <enclosure url="https://github.com/kdanet/sshkipper-releases/releases/download/v0.3.2/SSHKipper.dmg" length="48915189" type="application/octet-stream" sparkle:edSignature="HCnRyBeO010vd6gQZcoR77P1Pk826nKGNS6EF+fvqLoJhgMacw0yeT4BrRhpMtvagTnawjKxs9ZrsJt3/fsRCA=="/>
+    </item>
+    <item>
       <title>0.3.1</title>
       <pubDate>Sun, 06 Dec 2026 05:02:59 GMT</pubDate>
       <sparkle:version>3598</sparkle:version>
@@ -295,6 +314,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: gRv4uQAI5K5bxM2X38XykG/XtTjcYnou3Z1s65UjN+vSk1uVP78Elwka2QRXKAq6J+cFCS0sApwE8OEyizeuBg==
-length: 69004
+edSignature: 0fk84/IelqB611SepLozRTVT/YOA1anbB1OWma1REFS9gsDxk37XQMpnVtWBwDhyKAlvwpeMVgN3pTcNbu8SCw==
+length: 75297
 -->
