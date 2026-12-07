@@ -7,6 +7,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>SSHKipper updates</description>
     <language>en</language>
     <item>
+      <title>0.3.3</title>
+      <pubDate>Mon, 07 Dec 2026 13:06:34 GMT</pubDate>
+      <sparkle:version>3616</sparkle:version>
+      <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <description xml:lang="en"><![CDATA[<h3>On the Mac</h3>
+<p>Fixes to the Agents mode and the places next to it after the 0.3.2 review.</p>
+<ul><li><b>An ended space no longer leaves hidden tabs.</b> After «End space…» its terminals' tabs stayed in the window out of sight: the palette found them and the machine stayed connected.</li><li><b>«End…» and «Couldn't end» questions go away when the document locks.</b> An answer after the unlock no longer ends what was read before it. The same for tmux questions: end, rename, failures.</li><li><b>A new agent opens on its own machine.</b> Switching the machine while an agent was starting could open the tab of a terminal with the same address on another server.</li><li><b>A space's tab of another machine chosen in the palette</b> brings that machine and that very space. Any tab of a space names its machine, Files and services included.</li><li><b>Server Services from the connections tree</b> open in a window tab and no longer take you into the Agents mode when the server already has such a tab in a space.</li><li><b>A custom command like <code>bash ./script.sh</code></b> shows as an agent from the start.</li><li>A space's terminal tab attaches again after a pause when herdr refuses, not on every event of the machine.</li><li>The document's web pages come back into the window's tabs after an unlock; a desktop moved back from its own window returns to the bar it left.</li><li>The close question numbers same-name tabs as the bar does.</li><li>A page title in a space's browser is cleaned of invisible and control characters.</li><li>The «i» button of a document in the sidebar no longer stays from an earlier hover.</li></ul>
+<h3>On Android</h3>
+<ul><li>No changes; the version moves together with the Mac app.</li></ul>
+<p><b>Requirements</b> — Android 12 or later, or macOS 26 or later on a Mac with Apple Silicon.</p>]]></description>
+      <description xml:lang="ru"><![CDATA[<h3>На Mac</h3>
+<p>Исправления режима «Агенты» и соседних мест после ревью 0.3.2.</p>
+<ul><li><b>Завершённое пространство больше не оставляет скрытых вкладок.</b> После «Завершить пространство» вкладки его терминалов оставались в окне невидимыми: палитра находила их, а машина оставалась на связи.</li><li><b>Вопросы «Завершить…» и «Не удалось завершить» исчезают при блокировке документа.</b> Ответ после разблокировки больше не завершит то, что было прочитано до неё. То же у вопросов tmux: завершить, переименовать, «не удалось».</li><li><b>Новый агент открывается на своей машине.</b> Если переключить машину, пока агент запускается, могла открыться вкладка терминала с тем же адресом на другом сервере.</li><li><b>Вкладка пространства другой машины из палитры</b> открывает ту машину и то самое пространство. Машину называет любая вкладка пространства, в том числе «Файлы» и службы.</li><li><b>«Службы сервера» из дерева подключений</b> открываются во вкладке окна, а не уводят в режим «Агенты», если у сервера уже есть такая вкладка в пространстве.</li><li><b>«Своя команда» вида <code>bash ./скрипт.sh</code></b> сразу видна как агент.</li><li>Вкладка терминала пространства после отказа herdr подключается снова через паузу, а не на каждое событие машины.</li><li>Веб-страницы документа после разблокировки возвращаются во вкладки окна, рабочий стол из своего окна — на ту полосу, откуда ушёл.</li><li>В вопросе о закрытии одноимённые вкладки нумеруются так же, как на полосе.</li><li>Заголовок страницы в браузере пространства очищается от невидимых и управляющих символов.</li><li>Кнопка «i» у документа в боковой панели не остаётся от прошлого наведения.</li></ul>
+<h3>На Android</h3>
+<ul><li>Изменений нет, версия поднята вместе с Mac.</li></ul>
+<p><b>Требования</b> — Android 12 и новее или Mac с Apple Silicon и macOS 26 и новее.</p>]]></description>
+      <enclosure url="https://github.com/kdanet/sshkipper-releases/releases/download/v0.3.3/SSHKipper.dmg" length="48859213" type="application/octet-stream" sparkle:edSignature="MPiujRrmDfvorVMug7SkBc6syn6zOwyNKPFOHrE0IMUkLjviuci/K4Hwiq0Njg81UMs4+pFBXbgR8ZmRnUn5Ag=="/>
+    </item>
+    <item>
       <title>0.3.2</title>
       <pubDate>Mon, 07 Dec 2026 07:53:09 GMT</pubDate>
       <sparkle:version>3611</sparkle:version>
@@ -314,6 +335,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0fk84/IelqB611SepLozRTVT/YOA1anbB1OWma1REFS9gsDxk37XQMpnVtWBwDhyKAlvwpeMVgN3pTcNbu8SCw==
-length: 75297
+edSignature: 4aUFl+4GKkSJSyRbfHi+wkFm8lF1WYnGxKhlwo940wrE5hc8kQq/SxxUqmMfk+ysoWnFl6Am5Fi1e8B657n2Bw==
+length: 81054
 -->
