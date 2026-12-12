@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>SSHKipper updates</description>
     <language>en</language>
     <item>
+      <title>0.4.1</title>
+      <pubDate>Sat, 12 Dec 2026 11:26:43 GMT</pubDate>
+      <sparkle:version>3681</sparkle:version>
+      <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <description xml:lang="en"><![CDATA[<h3>On Mac</h3>
+<ul><li><b>A new icon</b>: two sails above a wave instead of the helm.</li><li><b>A start page</b> with recent connections and selective tab recovery. Terminal tabs are told apart by path, connection settings are searchable, root accounts are grouped.</li><li><b>More reliable agent chats:</b></li><li>drafts, queued messages and attachments survive a document lock, a closed chat or handing the session to the terminal;</li><li>locking a document closes its chats and permission requests;</li><li>«Edit message» and discarding changes restore files through Git by exact paths (renames and names like <code>[id].tsx</code> included);</li><li>stopping and retrying a Codex or Claude Code turn no longer mixes up turns and late replies;</li><li>simpler approvals, changes shown per file.</li><li><b>Terminal:</b> a command from a chat re-checks which tab and server it goes to before it is typed.</li><li><b>Saving:</b> a path-check timeout no longer leaves a document stuck mid-write, a damaged chat list is never replaced with an empty one, a file edited in an external editor is compared before it is replaced.</li><li><b>SSH proxy for other programs:</b> revoking access ends pending permissions, quitting accounts for program channels.</li><li><b>Faster:</b> Claude history opens about 5× faster, file search and folder reads moved off the main thread, the Agents mode opens twice as fast the first time.</li></ul>
+<h3>On Android</h3>
+<ul><li>A Mac keyboard for narrow portrait phones; rarer keys behind Fn on large screens.</li><li>Long tab names no longer push the close button away; nearby islands are labelled.</li><li>The open Mac remote locks after five seconds in the background; pairing is more reliable.</li></ul>]]></description>
+      <description xml:lang="ru"><![CDATA[<h3>На Mac</h3>
+<ul><li><b>Новый значок</b>: два паруса над волной вместо штурвала.</li><li><b>Стартовая страница</b> с недавними подключениями и выборочным восстановлением вкладок. Вкладки терминала различаются по пути, настройки подключения ищутся поиском, root-учётки сгруппированы.</li><li><b>Чаты агентов надёжнее:</b></li><li>черновики, очередь сообщений и вложения не теряются при блокировке документа, закрытии чата или переходе в терминал;</li><li>блокировка документа закрывает его чаты и запросы разрешений;</li><li>«Изменить сообщение» и отмена правок восстанавливают файлы через Git по точным путям (включая переименования и имена вроде <code>[id].tsx</code>);</li><li>остановка и повтор хода Codex и Claude Code больше не путают ходы и поздние ответы;</li><li>одобрения упрощены, изменения видны по каждому файлу.</li><li><b>Терминал:</b> команда из чата перед вводом заново проверяет, в какую вкладку и на какой сервер она уйдёт.</li><li><b>Сохранение:</b> таймаут проверки пути больше не оставляет документ в состоянии записи, повреждённый список чатов не заменяется пустым, правка файла во внешнем редакторе сверяется перед заменой.</li><li><b>SSH-прокси для других программ:</b> при отзыве доступа прекращаются ожидающие разрешения, выход из приложения учитывает каналы программ.</li><li><b>Быстрее:</b> история Claude открывается примерно в 5 раз быстрее, поиск файлов и чтение папок ушли с главного потока, режим «Агенты» в первый раз открывается вдвое быстрее.</li></ul>
+<h3>На Android</h3>
+<ul><li>Клавиатура Mac для узких телефонов в книжной ориентации, редкие клавиши — за Fn на больших экранах.</li><li>Длинные имена вкладок больше не выталкивают кнопку закрытия, соседние острова подписаны.</li><li>Открытый пульт Mac блокируется после пяти секунд в фоне; сопряжение надёжнее.</li></ul>]]></description>
+      <enclosure url="https://github.com/kdanet/sshkipper-releases/releases/download/v0.4.1/SSHKipper.dmg" length="50701666" type="application/octet-stream" sparkle:edSignature="97hMASHlu8hCZ/dChb53NOBCQs1FhYKz3wxJKApm5KpmZ/RlSzsnyON6AbZfyFOPthlsNP+4UF/vmAFns7oSCg=="/>
+    </item>
+    <item>
       <title>0.4.0</title>
       <pubDate>Fri, 11 Dec 2026 19:49:18 GMT</pubDate>
       <sparkle:version>3673</sparkle:version>
@@ -354,6 +371,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 6oTqVhRCpA3GDCsIW1/X+VUStcJ2nZErbHKt9fl6/fZKo2wt4RSc7xrgX4Opuz2uDWg5SOc9S6DcJYfBoD04CA==
-length: 91017
+edSignature: KJzxg0IY4uySegvZaBp+jiwv3Qpxt8uFVXgjnCtmdf6y6KOTCDOKXNPzczuttRhAUb2TjHvh7s6VwDs4sU1mDw==
+length: 96606
 -->
