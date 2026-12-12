@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>SSHKipper updates</description>
     <language>en</language>
     <item>
+      <title>0.4.2</title>
+      <pubDate>Sat, 12 Dec 2026 12:28:37 GMT</pubDate>
+      <sparkle:version>3685</sparkle:version>
+      <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <description xml:lang="en"><![CDATA[<h3>On Mac</h3>
+<ul><li><b>A simpler start page.</b> Previous tabs are one line with «Restore» and ×; click it to choose individual tabs. Recent servers lose their identical icons, the search field runs on ↩ without a Find button, and the footer keeps «New connection…» and «This Mac's terminal».</li></ul>
+<h3>On Android</h3>
+<ul><li>The Mac keyboard under the terminal has rounded bottom corners, like the pane around it; the outer keys are not clipped.</li><li>The selected tab's corner follows the pane's curve.</li><li>No more light band with a straight edge under the panes at the gesture bar (seen on Samsung).</li></ul>]]></description>
+      <description xml:lang="ru"><![CDATA[<h3>На Mac</h3>
+<ul><li><b>Стартовая страница проще.</b> Прошлые вкладки — одна строка с «Вернуть» и ×, выбор отдельных вкладок — по нажатию на неё. В «Недавних» нет одинаковых значков, поле поиска запускается клавишей ↩ без кнопки «Найти», внизу остались «Новое подключение…» и «Терминал этого Mac».</li></ul>
+<h3>На Android</h3>
+<ul><li>У клавиатуры Mac под терминалом скруглены нижние углы, как у панели вокруг неё; крайние клавиши не срезаются.</li><li>Угол выделенной вкладки скруглён в тон углу панели.</li><li>Под панелями больше нет светлой полосы с прямым краем у полосы жестов (заметно на Samsung).</li></ul>]]></description>
+      <enclosure url="https://github.com/kdanet/sshkipper-releases/releases/download/v0.4.2/SSHKipper.dmg" length="50701209" type="application/octet-stream" sparkle:edSignature="uUW6k+f92kc6caF5FApBAgjKnieMeoMjmzQcRsxGCtjhO1LRQ9A7K3r6weGlENbJ7dMGQZ47uKD9AxLYD+PkAw=="/>
+    </item>
+    <item>
       <title>0.4.1</title>
       <pubDate>Sat, 12 Dec 2026 11:26:43 GMT</pubDate>
       <sparkle:version>3681</sparkle:version>
@@ -371,6 +388,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: KJzxg0IY4uySegvZaBp+jiwv3Qpxt8uFVXgjnCtmdf6y6KOTCDOKXNPzczuttRhAUb2TjHvh7s6VwDs4sU1mDw==
-length: 96606
+edSignature: o4DIZ+qpkza2LmtSr9VcKl/0BoiZIy0tOnRFIRRRk215ZwJR/Ljjn/WCT/xo8pn0fqD3ca5LhBnbdMF5ry45CA==
+length: 99044
 -->
