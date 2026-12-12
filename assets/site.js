@@ -1,4 +1,4 @@
-/* SSHKipper landing: the ASCII helm, and a camera over each replica of an app screen — it scales the fixed-size
+/* SSHKipper landing: the ASCII sailboat, and a camera over each replica of an app screen — it scales the fixed-size
    screen to its stage, moves to the part a story step talks about and rings it. Stories advance by themselves while on
    screen; a click on a step jumps to it. With reduced motion nothing moves by itself. Plain script, no dependencies. */
 (function () {
@@ -14,7 +14,7 @@
   Timeline.prototype.at = function (ms, fn) { this.ids.push(setTimeout(fn, ms)); };
   Timeline.prototype.stop = function () { this.ids.forEach(clearTimeout); this.ids = []; };
 
-  /* ---------- ASCII helm (the logo drawn in characters, slowly turning) ---------- */
+  /* ---------- ASCII sailboat (the logo drawn in characters, rocking on the waves) ---------- */
   (function helm() {
     var box = document.getElementById('helm');
     if (!box) return;
@@ -24,10 +24,10 @@
     var COLS = 76, ROWS = 42, SEA = 5, ramp = ' .:-=+*#%@';
     var cv = document.createElement('canvas'); cv.width = COLS; cv.height = COLS;
     var ctx = cv.getContext('2d', { willReadFrequently: true });
-    var a = 0, f = 0;
+    var f = 0;
     function draw() {
       if (!img.complete || !img.naturalWidth) return;
-      ctx.clearRect(0, 0, COLS, COLS); ctx.save(); ctx.translate(COLS / 2, COLS / 2); ctx.rotate(a);
+      ctx.clearRect(0, 0, COLS, COLS); ctx.save(); ctx.translate(COLS / 2, COLS / 2); ctx.rotate(0.06 * Math.sin(f * 0.09));
       ctx.drawImage(img, -COLS * 0.46, -COLS * 0.46, COLS * 0.92, COLS * 0.92); ctx.restore();
       var d = ctx.getImageData(0, 0, COLS, COLS).data, w = '', b = '', s = '';
       for (var y = 0; y < ROWS; y++) {
@@ -49,7 +49,7 @@
         s += '\n';
       }
       W.textContent = w; B.textContent = b; S.textContent = s;
-      a += 0.012; f++;
+      f++;
     }
     img.onload = draw;
     var id = 0;

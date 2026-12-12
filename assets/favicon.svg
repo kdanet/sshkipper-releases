@@ -1,15 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
 <title>SSHKipper</title>
-<rect x="0" y="0" width="512" height="512" rx="115.2" fill="#13294B"></rect>
-<path d="M310.73 123.88L328.51 80.94" stroke="#FFFFFF" stroke-width="35.75" stroke-linecap="round"></path>
-<path d="M388.12 201.27L431.06 183.49" stroke="#FFFFFF" stroke-width="35.75" stroke-linecap="round"></path>
-<path d="M388.12 310.73L431.06 328.51" stroke="#FFFFFF" stroke-width="35.75" stroke-linecap="round"></path>
-<path d="M310.73 388.12L328.51 431.06" stroke="#FFFFFF" stroke-width="35.75" stroke-linecap="round"></path>
-<path d="M201.27 388.12L183.49 431.06" stroke="#FFFFFF" stroke-width="35.75" stroke-linecap="round"></path>
-<path d="M123.88 310.73L80.94 328.51" stroke="#FFFFFF" stroke-width="35.75" stroke-linecap="round"></path>
-<path d="M123.88 201.27L80.94 183.49" stroke="#FFFFFF" stroke-width="35.75" stroke-linecap="round"></path>
-<path d="M201.27 123.88L183.49 80.94" stroke="#FFFFFF" stroke-width="35.75" stroke-linecap="round"></path>
-<circle cx="256" cy="256" r="143.01" fill="none" stroke="#FFFFFF" stroke-width="28.6"></circle>
-<circle cx="256" cy="256" r="89.38" fill="#3D8BFF"></circle>
-<path d="M199.39 270.89C217.27 235.14 238.12 235.14 256 257.19C273.88 279.83 294.73 279.83 312.61 242.89" fill="none" stroke="#FFFFFF" stroke-width="23.52" stroke-linecap="round" stroke-linejoin="round"></path>
+<rect x="0" y="0" width="512" height="512" rx="115.2" fill="#13294B"/>
+<path d="M270.72 58.75C270.72 39.91 286.62 34.61 299.57 47.56C369.05 120.58 406.14 210.07 411.44 288.09Q412.62 307.76 396.13 318.71C358.27 343.97 320.36 333.37 282.5 316Q270.72 310.58 270.72 296.92ZM223.62 132.35L223.62 269.84C223.62 283.08 215.96 284.09 205.95 280.55C173.1 269.01 140.18 267.07 107.33 293.8C92.31 305.99 78.18 289.56 89.08 274.25L198.89 124.7C208.31 111.16 223.62 115.28 223.62 132.35Z" fill="#FFFFFF"/>
+<path d="M97.02 382.59C203.01 276.61 308.99 488.58 414.98 382.59" fill="none" stroke="#3D8BFF" stroke-width="50.05" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
