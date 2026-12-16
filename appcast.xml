@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>SSHKipper updates</description>
     <language>en</language>
     <item>
+      <title>0.5.0</title>
+      <pubDate>Wed, 16 Dec 2026 12:53:38 GMT</pubDate>
+      <sparkle:version>3912</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <description xml:lang="en"><![CDATA[<h3>On the Mac</h3>
+<ul><li><b>Stylish interface.</b> Settings → Appearance → “Interface style” → “Stylish” (after a restart): larger and rounder, capsule tabs, buttons and text fields, the tree on the window’s ground, a tab and its sheets as one surface without lines, colour only where it means something. Order, keys and the terminal stay the same. “Classic” stays as it was.</li><li><b>Relay — a backup way in to your servers</b> (experimental). A “Relay” node installs a relay on your VPS with one button, “Add servers…” puts an anchor on servers, and the servers get a “Relay” profile last in line: when Tailscale and the bastion don’t answer, the connection goes through your VPS over HTTPS on 443. Nothing to install on this Mac. It doesn’t replace Tailscale; it is a way in for when Tailscale is down. The relay’s page shows its state, servers and a day of monitoring, and a notification comes when the state changes.</li><li><b>Remote screens are faster and lighter:</b></li><li>VNC on a slow link gets continuous updates and only what changed;</li><li>a closed RDP tab leaves no files behind, a hidden one spends no traffic on statistics;</li><li>hidden screen tabs rest;</li><li>Screen Sharing goes straight to a Mac only when Tailscale confirms a direct path, and says when it goes through Tailscale’s relay;</li><li>Sill keeps its way to the Mac between sessions and doesn’t freeze when a keyframe never comes;</li><li>all screens share one clipboard path, and a desktop’s port is kept across reconnects.</li><li><b>What’s left of agent subscriptions</b> — a ring with a percentage on a server’s row in the Agents mode (the 5-hour and weekly windows), with no chat open.</li><li>A command you approve in a chat is shown as it will run. Terminal text in a canvas block and in approvals comes without control codes.</li><li>Editing a server’s file in your own editor: saving during an upload no longer breaks it or raises a false “changed on the server” question.</li><li>A file a web page downloads instantly shows its size in Transfers instead of “0 B”, and the downloads button no longer stays blue after the end. “Show all” beside a database table filter’s note opens the whole text instead of an empty sliver.</li><li>Session logs wrap their actions under the name instead of cutting them. On the start page, section headers line up with the rows’ text.</li></ul>
+<h3>On Android</h3>
+<ul><li>The “Relay” profile works on the phone too: the same fallback order, and the relay node opens a page with its state, servers and a check. Installing, servers and the key stay on the Mac.</li></ul>
+<p><b>Requirements</b> — Android 12 or later, or a Mac with Apple Silicon and macOS 26 or later. The relay needs your own VPS with SSH access.</p>]]></description>
+      <description xml:lang="ru"><![CDATA[<h3>На Mac</h3>
+<ul><li><b>Стильный интерфейс.</b> Настройки → Оформление → «Стиль интерфейса» → «Стильный» (после перезапуска): крупнее и скруглённее, вкладки, кнопки и поля ввода — капсулы, дерево на фоне окна, вкладка и листы — одна поверхность без линий, цвет только там, где он что-то значит. Порядок, клавиши и терминал те же. «Классический» остаётся прежним.</li><li><b>Ретранслятор — запасной вход к серверам</b> (опытная возможность). Узел «Ретранслятор» ставит ретранслятор на ваш VPS кнопкой, «Добавить серверы…» ставит на серверы якорь, и у серверов появляется профиль «Ретранслятор» последним: если не ответили Tailscale и бастион, вход идёт через ваш VPS по HTTPS на 443. На этом Mac ничего ставить не нужно. Это не замена Tailscale, а вход на случай, когда он недоступен. Страница ретранслятора показывает его состояние, серверы и наблюдение за сутки; при смене состояния приходит уведомление.</li><li><b>Удалённые экраны быстрее и бережнее:</b></li><li>VNC на медленной связи получает непрерывные обновления и только изменённое;</li><li>закрытая вкладка RDP не оставляет файлов, скрытая не тратит трафик на статистику;</li><li>скрытые вкладки экранов отдыхают;</li><li>«Общий экран» идёт к Mac напрямую, только когда Tailscale подтверждает прямой путь, и пишет, идёт ли он через ретранслятор Tailscale;</li><li>Sill держит путь к Mac между сессиями и не замирает, если ключевой кадр не пришёл;</li><li>у всех экранов один способ обмена буфером, а порт рабочего стола сохраняется при переподключении.</li><li><b>Остаток подписок агентов</b> — кольцо с процентом у строки сервера в режиме «Агенты» (окна 5 часов и неделя), без открытого чата.</li><li>Команда, которую вы разрешаете в чате, показывается так, как будет выполнена. Текст терминала в блоке на холсте и в разрешениях — без управляющих кодов.</li><li>Правка файла сервера в своём редакторе: сохранение во время выгрузки больше не обрывает её и не вызывает ложный вопрос «изменён на сервере».</li><li>Файл, который веб-страница скачала мгновенно, показывает в «Передачах» свой размер, а не «0 Б», и кнопка загрузок после конца не остаётся синей. «Показать полностью» у пояснения фильтра таблицы базы открывает текст целиком, а не пустую полоску.</li><li>В журналах сессий действия переносятся под имя, а не обрезаются. На стартовой странице заголовки разделов выровнены с текстом строк.</li></ul>
+<h3>На Android</h3>
+<ul><li>Профиль «Ретранслятор» работает и на телефоне: тот же порядок запасных путей, а узел ретранслятора открывает страницу с его состоянием, серверами и проверкой. Установка, серверы и ключ — на Mac.</li></ul>
+<p><b>Требования</b> — Android 12 и новее или Mac с Apple Silicon и macOS 26 и новее. Для ретранслятора нужен свой VPS с доступом по SSH.</p>]]></description>
+      <enclosure url="https://github.com/kdanet/sshkipper-releases/releases/download/v0.5.0/SSHKipper.dmg" length="76257641" type="application/octet-stream" sparkle:edSignature="epSaz5DjibuEA/IaA3hL648G6LvSfAc6DDPbNE2VNKanNSUcwi3q3SFuCcYN2zbu5B9H4QIoNegYmthR2y6uAg=="/>
+    </item>
+    <item>
       <title>0.4.2</title>
       <pubDate>Sat, 12 Dec 2026 12:28:37 GMT</pubDate>
       <sparkle:version>3685</sparkle:version>
@@ -388,6 +407,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: o4DIZ+qpkza2LmtSr9VcKl/0BoiZIy0tOnRFIRRRk215ZwJR/Ljjn/WCT/xo8pn0fqD3ca5LhBnbdMF5ry45CA==
-length: 99044
+edSignature: nB0393MK9aWrFaEXNea+Lhjae6BcGJ2uMGlB+Ozmu9ToiZ6GAmOoCLQNz+VO4gC1WAiceefMXcnQ5AoFq31FCw==
+length: 107352
 -->
