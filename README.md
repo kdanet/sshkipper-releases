@@ -17,19 +17,19 @@ A native SSH manager for macOS and Android.</p>
 
 SSHKipper opens a server behind any number of bastions (jump hosts) with one double-click and fills in the keys,
 passwords and TOTP codes at every hop. Around it, in one window and one encrypted document: a Ghostty terminal with tmux,
-an AI agent that asks before anything dangerous, server services (Docker, Nginx, Cron, Supervisor, security), databases,
+an AI agent that asks before anything dangerous, chats with Claude Code and Codex running on your servers, server services (Docker, Nginx, Cron, Supervisor, security), databases,
 SFTP and cloud storage, tunnels, web consoles, remote desktops and automations.
 
 **Requirements:** macOS 26 or later, Apple Silicon. Free for up to five servers, no account.
 
-The Android app requires Android 12 or later. Choose **Download APK** to install it or **Add to Obtainium** to track releases. You can also add `https://github.com/kdanet/sshkipper-releases` as a source in Obtainium. [Android downloads](https://sshkipper.com/#android)
+The Android app requires Android 12 or later. Choose **Download APK** to install it or **Add to Obtainium** to track releases. You can also add `https://github.com/kdanet/sshkipper-releases` as a source in Obtainium. [What the Android app does](https://sshkipper.com/android/)
 
 ## What’s in this repository
 
 | Path | What it is |
 |---|---|
-| `index.html`, `features/`, `privacy/`, `404.html` | The website, served by GitHub Pages at [sshkipper.com](https://sshkipper.com) (`CNAME`) |
-| `assets/` | Stylesheets, scripts, fonts (served from the site — no third-party requests), icons and link previews |
+| `index.html`, `android/`, `features/`, `privacy/`, `404.html` | The website, served by GitHub Pages at [sshkipper.com](https://sshkipper.com) (`CNAME`) |
+| `assets/` | Stylesheets, scripts, fonts (served from the site — no third-party requests), icons, link previews and the Android app’s screenshots (`android/`) |
 | `appcast.xml` | The Sparkle update feed the app reads |
 | `en/`, `buy/` | Redirects from old addresses |
 | [Releases](https://github.com/kdanet/sshkipper-releases/releases) | `SSHKipper.dmg` for Mac, signed with Developer ID and notarized by Apple, and the signed `SSHKipper.apk` for Android |

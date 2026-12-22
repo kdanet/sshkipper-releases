@@ -104,15 +104,19 @@ html.light .th-l { display: inline-block !important; }
 .k-h2 { margin: 0; font-size: clamp(32px, 4vw, 50px); line-height: 1.05; letter-spacing: -.04em; font-weight: 700; }
 .k-h2-sub { margin: 14px 0 0; max-width: 680px; font-size: 18px; color: var(--ink2); }
 
-/* ---------- Android download ---------- */
-.k-android { width: min(1180px, calc(100% - 2 * var(--gutter))); margin: 48px auto 0; padding: clamp(24px, 3.2vw, 44px);
-  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 24px 40px;
-  background: var(--bg2); border: 1px solid var(--line); border-radius: 16px; }
+/* ---------- Android: its own page's teaser ---------- */
+.k-android { width: min(1180px, calc(100% - 2 * var(--gutter))); margin: 64px auto 0; padding: clamp(24px, 3.4vw, 52px);
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); align-items: center; gap: 32px 52px;
+  background: radial-gradient(80% 90% at 80% 20%, color-mix(in oklab, var(--accent) 10%, transparent), transparent 75%), var(--card); box-shadow: 0 0 0 1px var(--line); border-radius: 28px; }
 .k-android h2 { margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.1; letter-spacing: -.035em; }
-.k-android p { margin: 10px 0 0; max-width: 48ch; font-size: 16px; color: var(--ink2); }
-.k-android .k-ctas { margin: 0; justify-content: flex-start; }
+.k-android p { margin: 14px 0 0; max-width: 48ch; font-size: 16.5px; color: var(--ink2); }
+.k-android p.k-eyebrow { margin: 0 0 12px; font-size: 14px; color: var(--accentInk); } .k-android p.k-small { margin-top: 16px; font-size: 13.5px; text-align: left; }
+.k-android ul { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 11px; }
+.k-android li { display: flex; align-items: center; gap: 11px; font-size: 15.5px; } .k-android li .ms { font-size: 20px; color: var(--accentInk); flex: none; }
+.k-android .k-ctas { margin: 28px 0 0; justify-content: flex-start; }
 .k-android .k-btn .ms { color: inherit; }
-@media (max-width: 900px) { .k-android { grid-template-columns: minmax(0, 1fr); } }
+.k-android .d-herostage { margin: 0 0 22px; }
+@media (max-width: 960px) { .k-android { grid-template-columns: minmax(0, 1fr); } .k-android .d-herostage { max-width: 620px; margin-inline: auto; } }
 
 /* ---------- Before → after ---------- */
 .k-ba-wrap { max-width: 1240px; margin: 0 auto; padding: 160px var(--gutter) 0; }
@@ -640,7 +644,7 @@ html.light .th-l { display: inline-block !important; }
   .k-nav nav a { padding: 6px 8px; }
 }
 /* tablets: «Features» and «Pricing» stay in the bar beside the theme and download */
-@media (max-width: 900px) { .k-nav nav a:not(:first-child):not([href$="#pricing"]) { display: none; } .k-nav { gap: 14px; } }
+@media (max-width: 900px) { .k-nav nav a:not(:first-child):not([href$="#pricing"]):not([href$="android/"]) { display: none; } .k-nav { gap: 14px; } }
 @media (max-width: 960px) {
   .k-story { padding-top: 110px; }
   .k-story-head { grid-template-columns: minmax(0, 1fr); }
@@ -805,4 +809,56 @@ html.secbar-on { scroll-padding-top: 122px; }
   .k-step.on .k-n { background: none; color: var(--ink3); box-shadow: inset 0 0 0 1px var(--line); }
   .k-step .k-st b { color: var(--ink); }
   .k-step .k-st span { color: var(--ink2); }
+}
+
+/* /android/ (2026-12-22): the home page's sections around real screenshots of the app — three phones or three unfolded
+   screens in a row, one row that scrolls sideways on a phone. Unlike the Mac's windows they stay on phones: a phone's
+   screen is readable at a phone's size. */
+.d-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.d-frame { display: block; position: relative; padding: 7px; border-radius: 30px; background: #15171d;
+  box-shadow: 0 0 0 1px color-mix(in oklab, var(--ink) 16%, transparent), 0 34px 60px -30px rgba(10, 20, 45, .5); }
+.d-frame.square, .d-frame.wide { border-radius: 24px; }
+:where(html:not(.light)) .d-frame { box-shadow: 0 0 0 1px rgba(255, 255, 255, .13), 0 34px 60px -30px rgba(0, 0, 0, .9); }
+html.light .d-frame { background: #fff; }
+.d-frame img, html.light .d-frame img.th-l { display: block !important; width: 100%; height: auto; border-radius: 23px; }
+.d-frame.square img, .d-frame.wide img { border-radius: 17px !important; }
+.d-frame img.th-l, html.light .d-frame img.th-d { display: none !important; }
+
+.d-herostage { position: relative; display: flex; align-items: flex-end; justify-content: center; margin: 60px auto 0; max-width: 1000px; }
+.d-herostage .d-frame { z-index: 1; }
+.d-herostage .d-frame.square { width: 74%; }
+.d-herostage .d-frame.phone { width: 25%; margin: 0 0 -26px -7%; z-index: 2; }
+.d-page .k-hero .k-chips { margin-top: 84px; }
+
+.d-stage { padding: clamp(24px, 3.4vw, 48px) clamp(20px, 3.4vw, 48px) clamp(26px, 3vw, 40px);
+  background: radial-gradient(90% 90% at 50% 0%, color-mix(in oklab, var(--accent) 9%, transparent), transparent 75%), var(--card); }
+.d-shots { display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); gap: 28px clamp(20px, 3vw, 44px); justify-content: center; }
+.d-shots.phone { grid-template-columns: repeat(var(--n, 3), minmax(0, 290px)); justify-content: space-evenly; }
+.d-shots figure { margin: 0; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
+.d-shots figcaption { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 12px; }
+.d-shots .k-st b { color: var(--ink); } .d-shots .k-st span { color: var(--ink2); }
+
+.d-tablewrap { margin-top: 36px; border-radius: 20px; background: var(--card); box-shadow: 0 0 0 1px var(--line); overflow: hidden; }
+.d-tablewrap table { width: 100%; border-collapse: collapse; font-size: 15.5px; }
+.d-tablewrap th, .d-tablewrap td { padding: 14px 22px; text-align: left; font-weight: 400; vertical-align: baseline; border-top: 1px solid var(--line); }
+.d-tablewrap thead th, .d-tablewrap thead td { border-top: 0; font-weight: 600; font-size: 14px; color: var(--ink2); }
+.d-tablewrap tbody th { width: 44%; font-weight: 600; letter-spacing: -.01em; }
+.d-tablewrap td { color: var(--ink2); }
+.d-tablewrap .ms { font-size: 20px; color: var(--ok); vertical-align: -4px; }
+
+@media (max-width: 960px) { .d-shots.phone[style*="--n:4"] { grid-template-columns: repeat(2, minmax(0, 290px)); } .d-shots { gap: 32px 22px; } }
+@media (max-width: 760px) {
+  .d-stage { padding: 0; background: none; box-shadow: none; border-radius: 0; overflow: visible; }
+  .d-shots, .d-shots.phone, .d-shots.phone[style*="--n:4"] { display: flex; justify-content: flex-start; gap: 16px; margin: 0 calc(-1 * var(--gutter)); padding: 2px var(--gutter) 8px;
+    overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 var(--gutter); scrollbar-width: none; overscroll-behavior-x: contain; }
+  .d-shots::-webkit-scrollbar { display: none; }
+  .d-shots figure { flex: 0 0 min(66%, 270px); scroll-snap-align: start; gap: 16px; }
+  .d-shots.square figure, .d-shots.wide figure { flex-basis: min(84%, 440px); }
+  .d-frame { box-shadow: 0 0 0 1px var(--line); }
+}
+@media (max-width: 640px) {
+  .d-herostage { margin-top: 40px; }
+  .d-herostage .d-frame.square { width: 82%; } .d-herostage .d-frame.phone { width: 31%; margin: 0 0 -18px -15%; }
+  .d-page .k-hero .k-chips { margin-top: 52px; }
+  .d-tablewrap table { font-size: 14px; } .d-tablewrap th, .d-tablewrap td { padding: 12px 12px; } .d-tablewrap tbody th { width: 40%; }
 }

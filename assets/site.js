@@ -592,6 +592,25 @@
         tl.at(t, function () { cam.ringOn(true); });
       }
     ],
+    agents: [
+      // the question, then what the agent did, line by line
+      function (app, tl, cam) {
+        app.classList.add('play');
+        $$(app, '.in').forEach(function (x) { x.classList.remove('in'); });
+        tl.at(500, function () { cam.ringOn(true); });
+        reveal($$(app, '.js-step'), tl, 700, 1200);
+      },
+      // it stops at the command and asks
+      function (app, tl, cam) {
+        app.classList.add('play');
+        $$(app, '.js-step').forEach(function (x) { x.classList.add('in'); });
+        $$(app, '.js-card').forEach(function (x) { x.classList.remove('in'); });
+        reveal($$(app, '.js-card'), tl, 500, 700);
+        tl.at(1700, function () { cam.ringOn(true); });
+      },
+      function (app, tl, cam) { tl.at(1150, function () { cam.ringOn(true); }); },
+      function (app, tl, cam) { tl.at(1150, function () { cam.ringOn(true); }); }
+    ],
     terminal: [
       // a release runs in tmux, the connection drops, the tab comes back to the same session: the release finished meanwhile
       function (app, tl, cam) {
@@ -772,6 +791,7 @@
       app.classList.toggle('done', i === 2); app.classList.toggle('play', i === 0); lines(app).forEach(function (l) { l.classList.add('in'); });
     },
     agent: function (app) { app.classList.remove('play'); $$(app, '.js-rv').forEach(function (x) { x.classList.add('in'); }); },
+    agents: function (app, i) { app.classList.toggle('play', i === 0); $$(app, '.js-step').forEach(function (x) { x.classList.add('in'); }); },
     services: function (app, i) { seg(app, VIEWS[i]); },
     databases: function (app) { app.classList.remove('play'); },
     terminal: function (app, i) { if (!app.classList.contains('win')) app.classList.remove('play'); app.classList.toggle('menu', i === 1); app.classList.remove('tx-lost'); app.classList.toggle('tx-back', i <= 1); },
@@ -781,6 +801,7 @@
 
   $$(document, '.k-story').forEach(function (story) {
     if (PHONE.matches) return;   // a phone shows no window replicas (site.css): the steps are a plain list there
+    if (!story.dataset.story) return;   // /android/ has the look but real screenshots: nothing to play
     var id = story.dataset.story, scenes = SCENES[id] || [];
     var scams = $$(story, '.k-cam').map(function (el) { return el._cam; }), btns = $$(story, '.k-step');
     var path = story.querySelector('.k-hops');
