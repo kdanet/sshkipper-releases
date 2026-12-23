@@ -825,10 +825,33 @@ html.light .d-frame { background: #fff; }
 .d-frame.square img, .d-frame.wide img { border-radius: 17px !important; }
 .d-frame img.th-l, html.light .d-frame img.th-d { display: none !important; }
 
+/* iPhone Duo, by the numbers of Apple's simulator (iPhone Duo.simdevicetype), in points of its screens. Folded: 466×678, the
+   hinge along the left edge, corners 8 there and 59 on the right; 1cqw = 5.05 pt. Unfolded: 951×669, corners 55, the crease in
+   the middle; 1cqw = 9.87 pt. */
+.d-frame.duo, html.light .d-frame.duo { container-type: inline-size; padding: 0; border-radius: 0; background: none; box-shadow: none; --metal: #3b3e45; --edge: #767a83; }
+html.light .d-frame.duo { --metal: #c9ccd2; --edge: #a3a7af; }
+.d-frame.duo > span { display: block; position: relative; background: #000; margin-left: 2.4cqw; padding: 2.8cqw 2.6cqw 2.8cqw 2.8cqw;
+  border-radius: 1.4cqw 14.4cqw 14.4cqw 1.4cqw;
+  box-shadow: inset 0 0 0 1px var(--edge), inset 0 0 0 1cqw var(--metal), 0 34px 60px -30px rgba(10, 20, 45, .5); }
+:where(html:not(.light)) .d-frame.duo > span { box-shadow: inset 0 0 0 1px var(--edge), inset 0 0 0 1cqw var(--metal), 0 34px 60px -30px rgba(0, 0, 0, .9); }
+.d-frame.duo img, html.light .d-frame.duo img.th-l { border-radius: 1.6cqw 11.7cqw 11.7cqw 1.6cqw; }
+/* The hinge, then the side button */
+.d-frame.duo::before { content: ""; position: absolute; left: 0; top: .7cqw; bottom: .7cqw; width: 2.5cqw; border-radius: 1.2cqw 0 0 1.2cqw;
+  background: linear-gradient(90deg, var(--edge), var(--metal) 35%, var(--metal) 80%, #0006), var(--metal); }
+.d-frame.duo:not(.open)::after { content: ""; position: absolute; z-index: -1; right: -.5cqw; top: 40cqw; width: 1.4cqw; height: 15cqw; border-radius: .5cqw; background: var(--edge); }
+.d-frame.duo.open > span { margin: 0; padding: 1.8cqw; border-radius: 7.4cqw;
+  box-shadow: inset 0 0 0 1px var(--edge), inset 0 0 0 .55cqw var(--metal), 0 34px 60px -30px rgba(10, 20, 45, .5); }
+.d-frame.duo.open img, html.light .d-frame.duo.open img.th-l { border-radius: 5.6cqw; }
+.d-frame.duo.open::before { z-index: 1; left: 50%; top: 0; bottom: 0; width: 1px; border-radius: 0;
+  background: linear-gradient(var(--edge) .6cqw, transparent .6cqw calc(100% - .6cqw), var(--edge) 0); }
+.d-frame.duo.open > span::after { content: ""; position: absolute; inset: 1.8cqw calc(50% - 1.6cqw); pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(0, 0, 0, .07) 42%, rgba(255, 255, 255, .03) 58%, transparent); }
+
 .d-herostage { position: relative; display: flex; align-items: flex-end; justify-content: center; margin: 60px auto 0; max-width: 1000px; }
 .d-herostage .d-frame { z-index: 1; }
 .d-herostage .d-frame.square { width: 74%; }
 .d-herostage .d-frame.phone { width: 25%; margin: 0 0 -26px -7%; z-index: 2; }
+.d-herostage .d-frame.duo { width: 28%; margin: 0 0 -30px -9%; z-index: 2; } .d-herostage .d-frame.duo.open { width: 80%; margin: 0; z-index: 1; }
 /* Screens of one shape side by side (the iPhone page) */
 .d-herostage.phones { gap: clamp(12px, 2.4vw, 28px); align-items: flex-start; }
 .d-herostage.phones .d-frame.phone { width: 31%; max-width: 300px; margin: 0; } .d-herostage.phones .d-frame.phone:nth-of-type(even) { margin-top: 34px; }
@@ -838,6 +861,8 @@ html.light .d-frame { background: #fff; }
   background: radial-gradient(90% 90% at 50% 0%, color-mix(in oklab, var(--accent) 9%, transparent), transparent 75%), var(--card); }
 .d-shots { display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); gap: 28px clamp(20px, 3vw, 44px); justify-content: center; }
 .d-shots.phone { grid-template-columns: repeat(var(--n, 3), minmax(0, 290px)); justify-content: space-evenly; }
+.d-shots.duo { grid-template-columns: repeat(var(--n, 3), minmax(0, 300px)); justify-content: space-evenly; }
+.d-shots figure.wide { grid-column: 1 / -1; width: 100%; max-width: 860px; margin-inline: auto; }
 .d-shots figure { margin: 0; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
 .d-shots figcaption { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 12px; }
 .d-shots .k-st b { color: var(--ink); } .d-shots .k-st span { color: var(--ink2); }
@@ -850,20 +875,20 @@ html.light .d-frame { background: #fff; }
 .d-tablewrap td { color: var(--ink2); }
 .d-tablewrap .ms { font-size: 20px; color: var(--ok); vertical-align: -4px; }
 
-@media (max-width: 960px) { .d-shots.phone[style*="--n:4"] { grid-template-columns: repeat(2, minmax(0, 290px)); } .d-shots { gap: 32px 22px; } }
+@media (max-width: 960px) { .d-shots.phone[style*="--n:4"], .d-shots.duo[style*="--n:4"] { grid-template-columns: repeat(2, minmax(0, 290px)); } .d-shots { gap: 32px 22px; } }
 @media (max-width: 760px) {
   .d-stage { padding: 0; background: none; box-shadow: none; border-radius: 0; overflow: visible; }
-  .d-shots, .d-shots.phone, .d-shots.phone[style*="--n:4"] { display: flex; justify-content: flex-start; gap: 16px; margin: 0 calc(-1 * var(--gutter)); padding: 2px var(--gutter) 8px;
+  .d-shots, .d-shots.phone, .d-shots.duo, .d-shots.phone[style*="--n:4"], .d-shots.duo[style*="--n:4"] { display: flex; justify-content: flex-start; gap: 16px; margin: 0 calc(-1 * var(--gutter)); padding: 2px var(--gutter) 8px;
     overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 var(--gutter); scrollbar-width: none; overscroll-behavior-x: contain; }
   .d-shots::-webkit-scrollbar { display: none; }
   .d-shots figure { flex: 0 0 min(66%, 270px); scroll-snap-align: start; gap: 16px; }
-  .d-shots.square figure, .d-shots.wide figure { flex-basis: min(84%, 440px); }
+  .d-shots.square figure, .d-shots.wide figure, .d-shots figure.wide { flex-basis: min(84%, 440px); }
   .d-frame { box-shadow: 0 0 0 1px var(--line); }
 }
 @media (max-width: 640px) {
   .d-herostage { margin-top: 40px; }
   .d-herostage.phones .d-frame.phone { width: 46%; margin: 0; } .d-herostage.phones .d-frame.phone:nth-of-type(3) { display: none; }
-  .d-herostage .d-frame.square { width: 82%; } .d-herostage .d-frame.phone { width: 31%; margin: 0 0 -18px -15%; }
+  .d-herostage .d-frame.duo.open { width: 88%; } .d-herostage .d-frame.duo:not(.open) { width: 36%; margin: 0 0 -20px -22%; } .d-herostage .d-frame.square { width: 82%; } .d-herostage .d-frame.phone { width: 31%; margin: 0 0 -18px -15%; }
   .d-page .k-hero .k-chips { margin-top: 52px; }
   .d-tablewrap table { font-size: 14px; } .d-tablewrap th, .d-tablewrap td { padding: 12px 12px; } .d-tablewrap tbody th { width: 40%; }
 }
