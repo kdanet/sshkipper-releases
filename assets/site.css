@@ -644,7 +644,8 @@ html.light .th-l { display: inline-block !important; }
   .k-nav nav a { padding: 6px 8px; }
 }
 /* tablets: «Features» and «Pricing» stay in the bar beside the theme and download */
-@media (max-width: 900px) { .k-nav nav a:not(:first-child):not([href$="#pricing"]):not([href$="android/"]) { display: none; } .k-nav { gap: 14px; } }
+@media (max-width: 900px) { .k-nav nav a:not(:first-child):not([href$="#pricing"]):not([href$="android/"]):not([href$="ios/"]) { display: none; } .k-nav { gap: 14px; } }
+@media (max-width: 480px) { .k-nav nav a:first-child { display: none; } }
 @media (max-width: 960px) {
   .k-story { padding-top: 110px; }
   .k-story-head { grid-template-columns: minmax(0, 1fr); }
@@ -828,6 +829,9 @@ html.light .d-frame { background: #fff; }
 .d-herostage .d-frame { z-index: 1; }
 .d-herostage .d-frame.square { width: 74%; }
 .d-herostage .d-frame.phone { width: 25%; margin: 0 0 -26px -7%; z-index: 2; }
+/* Screens of one shape side by side (the iPhone page) */
+.d-herostage.phones { gap: clamp(12px, 2.4vw, 28px); align-items: flex-start; }
+.d-herostage.phones .d-frame.phone { width: 31%; max-width: 300px; margin: 0; } .d-herostage.phones .d-frame.phone:nth-of-type(even) { margin-top: 34px; }
 .d-page .k-hero .k-chips { margin-top: 84px; }
 
 .d-stage { padding: clamp(24px, 3.4vw, 48px) clamp(20px, 3.4vw, 48px) clamp(26px, 3vw, 40px);
@@ -858,6 +862,7 @@ html.light .d-frame { background: #fff; }
 }
 @media (max-width: 640px) {
   .d-herostage { margin-top: 40px; }
+  .d-herostage.phones .d-frame.phone { width: 46%; margin: 0; } .d-herostage.phones .d-frame.phone:nth-of-type(3) { display: none; }
   .d-herostage .d-frame.square { width: 82%; } .d-herostage .d-frame.phone { width: 31%; margin: 0 0 -18px -15%; }
   .d-page .k-hero .k-chips { margin-top: 52px; }
   .d-tablewrap table { font-size: 14px; } .d-tablewrap th, .d-tablewrap td { padding: 12px 12px; } .d-tablewrap tbody th { width: 40%; }
