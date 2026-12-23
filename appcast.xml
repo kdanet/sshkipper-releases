@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>SSHKipper updates</description>
     <language>en</language>
     <item>
+      <title>0.6.1</title>
+      <pubDate>Wed, 23 Dec 2026 22:15:29 GMT</pubDate>
+      <sparkle:version>4330</sparkle:version>
+      <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <description xml:lang="en"><![CDATA[<h3>On the Mac</h3>
+<ul><li><b>Logins are set up in clear blocks.</b> Instead of a menu saying “Not set” and “as on this Mac”, every way to log in is a block with a picture, a name and a line on when to choose it. The fields open inside the chosen one.</li><li>Logging in to a server: a login and password, an account, a password asked at login and, when the folder has a login, the folder's.</li><li>The key: a file on this Mac (the keys in <code>~/.ssh</code> are listed), a key kept in the document, an SSH agent or no key.</li><li>The 2FA code, the bastion and the proxy, the login of a database, a remote desktop and a web page, the type of a tunnel and a proxy, and an account's key and code are chosen the same way.</li><li>You can look at another block and come back: the login, password and key you entered aren't lost.</li><li><b>Fixed in logins.</b></li><li>With several accounts, the first one is no longer chosen silently.</li><li>When the password is asked at login, SSHKipper logs in with the account's user name, not with the name of this Mac's user.</li><li>The login check doesn't call a password or a code an error when you chose to type it yourself.</li><li><b>The sidebar is in colour again.</b> Servers, terminals and desktops are a muted blue, databases and storage amber, tunnels, web pages and proxies green, automations and commands violet. Folders and accounts stay grey. A bright blue icon is only for what is open now.</li><li><b>Your own pictures can be picked as icons again.</b> The icon picker starts with your images: every picture in the document.</li><li><b>Automations.</b> The four ways to start — by hand, on a schedule, after another automation, on a server's event — are in sight at once, as tiles.</li><li><b>The relay.</b> Setting up a new relay is laid out in three steps.</li></ul>
+<h3>On Android</h3>
+<ul><li><b>Third-party licenses</b> are in Settings → About, with their full texts.</li></ul>
+<p><b>Requirements</b> — Android 12 or later, or a Mac with Apple Silicon and macOS 26 or later.</p>]]></description>
+      <description xml:lang="ru"><![CDATA[<h3>На Mac</h3>
+<ul><li><b>Вход настраивается понятными блоками.</b> Вместо меню со строками «Не задано» и «как на этом Mac» каждый способ — блок с картинкой, названием и пояснением, когда его выбирать. Поля открываются внутри выбранного.</li><li>Вход на сервер: «Логин и пароль», «Учётная запись», «Спрашивать пароль при входе», а если вход задан у папки — «Как у папки».</li><li>Ключ: файл с этого Mac (ключи из <code>~/.ssh</code> показаны списком), ключ в документе, SSH-агент или без ключа.</li><li>Так же выбираются код 2FA, бастион и прокси, вход в базу данных, на рабочий стол и веб-страницу, тип туннеля и прокси, ключ и код учётной записи.</li><li>Можно посмотреть другой блок и вернуться: введённые логин, пароль и ключ не теряются.</li><li><b>Исправлено во входе.</b></li><li>Если учётных записей несколько, первая больше не выбирается молча.</li><li>С «Спрашивать пароль при входе» вход идёт под именем из учётной записи, а не под именем пользователя этого Mac.</li><li>«Проверить вход» не называет ошибкой пароль или код, который вы сами решили вводить при входе.</li><li><b>Боковая панель снова в красках.</b> Серверы, терминалы и рабочие столы — приглушённо-синие, базы и хранилища — янтарные, туннели, веб-страницы и прокси — зелёные, автоматизации и команды — фиолетовые. Папки и учётные записи остались серыми. Ярко-синий значок — только у того, что открыто сейчас.</li><li><b>Свои картинки для значков можно выбрать ещё раз.</b> В выборе значка сверху — «Мои изображения»: все картинки документа.</li><li><b>Автоматизации.</b> Четыре способа запуска — вручную, по расписанию, после другой автоматизации, по событию сервера — видны сразу, плитками.</li><li><b>Ретранслятор.</b> Настройка нового ретранслятора расписана по трём шагам.</li></ul>
+<h3>На Android</h3>
+<ul><li><b>Лицензии сторонних компонентов</b> — в Настройках → «О приложении», с полными текстами.</li></ul>
+<p><b>Требования</b> — Android 12 и новее или Mac с Apple Silicon и macOS 26 и новее.</p>]]></description>
+      <enclosure url="https://github.com/kdanet/sshkipper-releases/releases/download/v0.6.1/SSHKipper.dmg" length="77268827" type="application/octet-stream" sparkle:edSignature="k6G5uPVT2KKrDtbv96SQnZ70CWhE5G9OBEAdbQ5PPWJIfeSavECn1qldaIkHka6CeEUwJtyyyTEEX0S1XIE4BQ=="/>
+    </item>
+    <item>
       <title>0.6.0</title>
       <pubDate>Wed, 23 Dec 2026 10:15:36 GMT</pubDate>
       <sparkle:version>4309</sparkle:version>
@@ -470,6 +489,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: UyKmaCCB+LjY5FN3x8RVvUxLQVGtA+epZN1Cpv8WyPDbbImJBslRkLlTdwwWXPxOnpswkr8BE+IPuPBP1E06DA==
-length: 156004
+edSignature: 0c2/ALsC3dumpUl3rO3/nYrzzqgZbSzmBwVmI+QIwt1kUvkAdV4xBHpmpdTwYKVGJL8oketFY3hmnIrRNdVuDA==
+length: 162171
 -->
