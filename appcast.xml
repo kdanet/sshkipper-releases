@@ -7,6 +7,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>SSHKipper updates</description>
     <language>en</language>
     <item>
+      <title>0.9.0</title>
+      <pubDate>Fri, 01 Jan 2027 22:43:47 GMT</pubDate>
+      <sparkle:version>4539</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <description xml:lang="en"><![CDATA[<h3>On Android</h3>
+<ul><li><b>The Mac remote works away from home too.</b> With Tailscale on both the Mac and the phone, the phone finds the Mac by itself outside your home network. If there is no connection, you are told why: the Mac is offline, or Tailscale is off.</li><li><b>See where the agent works and what it may do.</b> The server and the access level stand under the chat's title. Tap the line to see what the agent does by itself, what it asks about and what it may not do.</li><li><b>Change the model and the access from the phone.</b> Stricter takes effect at once, freer after your fingerprint. “Full access” can only be turned on at the Mac.</li><li><b>Claude Code and Codex chats on servers</b>, open on the Mac, are now on the phone beside the AI chat. Write to them, answer their questions and allow their actions.</li><li><b>“New chat” asks where and who:</b> the server, the AI assistant on the Mac or Claude Code or Codex on the server itself, and the folder. The tab open on the Mac stays as it is.</li><li><b>A notification when an agent is waiting for you.</b> If you leave the app while an agent is at work, the phone watches it until it is done. Turn it off in Settings → Mac.</li></ul>
+<h3>On Mac</h3>
+<ul><li><b>Settings → Phones:</b> this Mac's Tailscale address, and a switch that keeps the Mac awake while it is charging, so the phone can connect at any time.</li><li>A chat started on the phone no longer takes its server from the tab open on the Mac.</li></ul>
+<p>For what is new in the remote, update both the Mac and the phone.</p>
+<p><b>Requirements</b> — Android 12 or later, or a Mac with Apple Silicon and macOS 26 or later.</p>]]></description>
+      <description xml:lang="ru"><![CDATA[<h3>На Android</h3>
+<ul><li><b>«Пульт Mac» работает не только дома.</b> Если Tailscale включён на Mac и на телефоне, телефон сам находит Mac и вне домашней сети. Если связи нет, сказано почему: Mac не в сети или Tailscale выключен.</li><li><b>Видно, где работает агент и что ему можно.</b> Под заголовком чата — сервер и уровень доступа. Нажмите на строку: что агент сделает сам, о чём спросит и чего ему нельзя.</li><li><b>Модель и доступ меняются с телефона.</b> Строже — сразу, свободнее — после отпечатка. «Полный доступ» включается только на Mac.</li><li><b>Чаты Claude Code и Codex на серверах</b>, открытые на Mac, теперь видны на телефоне рядом с AI-чатом. Можно писать, отвечать на вопросы и разрешать действия.</li><li><b>«Новый чат» спрашивает, где и кто работает:</b> сервер, AI-ассистент на Mac либо Claude Code или Codex на самом сервере, и папка. Вкладка, открытая на Mac, не меняется.</li><li><b>«Агент ждёт вас» — уведомлением.</b> Если уйти из приложения, пока агент работает, телефон следит за ним, пока он не закончит. Отключается в Настройки → Mac.</li></ul>
+<h3>На Mac</h3>
+<ul><li><b>Настройки → Телефоны:</b> адрес этого Mac в Tailscale и «Не усыплять этот Mac, пока он на зарядке», чтобы телефон мог подключиться в любое время.</li><li>Чат, начатый с телефона, больше не берёт сервер из вкладки, открытой на Mac.</li></ul>
+<p>Для нового в пульте обновите и Mac, и телефон.</p>
+<p><b>Требования</b> — Android 12 и новее или Mac с Apple Silicon и macOS 26 и новее.</p>]]></description>
+      <enclosure url="https://github.com/kdanet/sshkipper-releases/releases/download/v0.9.0/SSHKipper.dmg" length="91848506" type="application/octet-stream" sparkle:edSignature="JJpNSaX3R/2syS9c1dQBZSwHhwpNVPXcqTd7DduHZdeOiaQs197VU4v9dA8hxedJ5oU0u4SbcmPyDf+e0Q52Bw=="/>
+    </item>
+    <item>
       <title>0.8.0</title>
       <pubDate>Fri, 01 Jan 2027 17:42:49 GMT</pubDate>
       <sparkle:version>4527</sparkle:version>
@@ -547,6 +568,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: W99F1U2WDpYovSUMRcI+PJmeccdAq4v9rtCkxAoBaSI3Szz+gbcixqFUzlzirg3v2jqfWv9sQEUIV6FRiv5HBA==
-length: 190966
+edSignature: 4r4tF2TRhgNUbQDY101iVsRp2RKqPN/XOPHTtLtqUNONfrxR0+gCrjHvZv/5xJAfU8iCGgfBFt5HaZ0RgEJMDA==
+length: 195808
 -->
