@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>SSHKipper updates</description>
     <language>en</language>
     <item>
+      <title>0.8.0</title>
+      <pubDate>Fri, 01 Jan 2027 17:42:49 GMT</pubDate>
+      <sparkle:version>4527</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <description xml:lang="en"><![CDATA[<h3>On Mac</h3>
+<ul><li><b>A Linux desktop on Wayland, through <a href="https://github.com/LewisOrton/tailremote">TailRemote</a>.</b> If this free program runs on a server, a “Desktop” row appears under the server in the tree by itself.</li><li>Double-click opens the screen in a tab. There is no address, port or code to type: SSHKipper learns them over SSH and checks that it is your server answering.</li><li>Copy, paste and undo (⌘C, ⌘V, ⌘Z) go to the server’s screen; the other ⌘ shortcuts stay with the app.</li><li>If there is no screen, you are told why: the program has stopped, there is no direct path, the video doesn't come. When the server is back, so is the screen.</li><li>What it needs: direct access in TailRemote (<code>tailremote direct on</code>) and a shared network, a VPN or Tailscale. The video goes directly, not through SSH or a bastion.</li><li>The row can be hidden: the server's card → “Services” → “Remote desktop (TailRemote)”.</li></ul>
+<h3>On Android</h3>
+<ul><li><b>The same desktop through TailRemote</b> with the controls you know: touch, trackpad, the Mac keyboard, two-finger zoom and the clipboard both ways.</li><li><b>A new look for the server list:</b> groups on a grey ground, search on top. The Mac chat, documents and settings look the same way.</li><li>Long error reasons are shown in full, and buttons stay on the screen with a large font.</li></ul>
+<p><b>Requirements</b> — Android 12 or later, or a Mac with Apple Silicon and macOS 26 or later.</p>]]></description>
+      <description xml:lang="ru"><![CDATA[<h3>На Mac</h3>
+<ul><li><b>Рабочий стол Linux на Wayland — через <a href="https://github.com/LewisOrton/tailremote">TailRemote</a>.</b> Если на сервере запущена эта бесплатная программа, под ним в дереве сама появится строка «Рабочий стол».</li><li>Двойной щелчок открывает экран во вкладке. Адрес, порт и код вводить не нужно: SSHKipper узнаёт их по SSH и проверяет, что отвечает именно ваш сервер.</li><li>Копирование, вставка и отмена (⌘C, ⌘V, ⌘Z) идут на экран сервера, остальные сочетания с ⌘ остаются приложению.</li><li>Если экрана нет, сказано почему: программа остановлена, нет прямого пути, не идёт видео. Вернулся сервер — вернётся и экран.</li><li>Что нужно: прямой доступ в TailRemote (<code>tailremote direct on</code>) и общая сеть, VPN или Tailscale. Видео идёт напрямую, не через SSH и не через бастион.</li><li>Строку можно скрыть: карточка сервера → «Службы» → «Рабочий стол (TailRemote)».</li></ul>
+<h3>На Android</h3>
+<ul><li><b>Тот же рабочий стол через TailRemote</b> с привычным управлением: касания, тачпад, клавиатура Mac, увеличение двумя пальцами и буфер обмена в обе стороны.</li><li><b>Новый вид списка серверов:</b> группы на сером фоне, поиск сверху. Чат с Mac, документы и настройки выглядят так же.</li><li>Длинные причины ошибок видны целиком, а кнопки не уезжают с экрана при крупном шрифте.</li></ul>
+<p><b>Требования</b> — Android 12 и новее или Mac с Apple Silicon и macOS 26 и новее.</p>]]></description>
+      <enclosure url="https://github.com/kdanet/sshkipper-releases/releases/download/v0.8.0/SSHKipper.dmg" length="92716249" type="application/octet-stream" sparkle:edSignature="dDnt/+QM6CfA+nilkbUOfzrgrkH4AiwoOP9LcYMnV0cFdYQd1OWxolwYPmHYv679YxIta55CzRl3+Aed+gnpAw=="/>
+    </item>
+    <item>
       <title>0.7.1</title>
       <pubDate>Thu, 31 Dec 2026 19:33:44 GMT</pubDate>
       <sparkle:version>4507</sparkle:version>
@@ -528,6 +547,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: y7b3lYYeMGKIHzErwDi4m87C2f2aygi0jFIeU9D8FQeeB5eMK3OrVXpvERL48uDybAU4kP8PTAEqLcw/ynu2Cg==
-length: 186421
+edSignature: W99F1U2WDpYovSUMRcI+PJmeccdAq4v9rtCkxAoBaSI3Szz+gbcixqFUzlzirg3v2jqfWv9sQEUIV6FRiv5HBA==
+length: 190966
 -->
