@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>SSHKipper updates</description>
     <language>en</language>
     <item>
+      <title>0.10.0</title>
+      <pubDate>Sat, 02 Jan 2027 12:18:36 GMT</pubDate>
+      <sparkle:version>4623</sparkle:version>
+      <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <description xml:lang="en"><![CDATA[<h3>On Mac</h3>
+<ul><li><b>The agent works with the app itself, not only with your servers.</b> Ask the AI panel, Claude Code or any other program connected over MCP: “Create connections from ~/servers.xlsx and sort them by project”, “Set the bastion gw for everything in the Prod folder”, “Make a tunnel to PostgreSQL on db1 and turn it on”.</li><li>It creates, changes, moves and deletes connections, folders, tunnels, databases and storages. It takes rows from Excel and CSV files too.</li><li>The whole list of changes is one card to approve and one ⌘Z to undo. If any change is not valid, none of them is made.</li><li>The model does not see the passwords in a table: SSHKipper fills them in.</li><li>The agent changes settings, opens the tab you need, and tells you what the app can do and where to turn it on.</li><li>The agent levels are the same as before: with “Read-only” it changes nothing, with “Full access” it does not ask, not even before deleting.</li><li><b>A command enters passwords and 2FA codes by itself.</b> For scripts that sign in to your servers on their own, such as one that fetches backups. In the editor of a command for this Mac, turn on “Enter passwords and 2FA codes without asking”. It works only while the command is running, and for the servers of its document.</li></ul>
+<h3>On Android</h3>
+<ul><li><b>One look for every screen:</b> cards lighter than the background, rows in groups, menus with a visible edge. The server list, the agent chat, files, storages, databases, the browser and the remote desktop have changed.</li><li><b>Terminal tabs in one row.</b> Switch with one tap; “+” opens another terminal on the same server.</li><li><b>The Mac keyboard</b> is in the app's colours, with larger keys. Slide a finger along the space bar to move the cursor. The arrows under the terminal are always visible.</li><li><b>Fixed:</b> the keyboard no longer stays over the server list after you leave the terminal.</li></ul>
+<p><b>Requirements</b> — Android 12 or later, or a Mac with Apple Silicon and macOS 26 or later.</p>]]></description>
+      <description xml:lang="ru"><![CDATA[<h3>На Mac</h3>
+<ul><li><b>Агент работает с самим приложением, а не только с серверами.</b> Попросите AI-панель, Claude Code или другую программу, подключённую по MCP: «Создай подключения из ~/servers.xlsx и разложи по проектам», «Всем в папке Prod поставь бастион gw», «Сделай туннель к PostgreSQL на db1 и включи его».</li><li>Он создаёт, меняет, переносит и удаляет подключения, папки, туннели, базы и хранилища. Строки берёт и из таблиц Excel и CSV.</li><li>Весь список правок — одна карточка с вопросом и одна отмена ⌘Z. Если не годится хоть одна правка, не делается ни одной.</li><li>Пароли из таблицы модель не видит: их подставляет SSHKipper.</li><li>Агент меняет настройки, открывает нужную вкладку и отвечает, что приложение умеет и где это включить.</li><li>Действуют прежние уровни агента: на «Только чтение» он ничего не меняет, на «Полном доступе» не спрашивает, в том числе об удалении.</li><li><b>Команда сама вводит пароли и коды 2FA.</b> Для скриптов, которые сами заходят на ваши серверы, например забирают бэкапы. В редакторе команды этого Mac включите «Вводить пароли и коды 2FA без вопроса». Это действует, только пока команда выполняется, и для серверов её документа.</li></ul>
+<h3>На Android</h3>
+<ul><li><b>Один облик для всех экранов:</b> карточки светлее фона, строки собраны в группы, у меню виден край. Изменились список серверов, чат с агентом, файлы, хранилища, базы, браузер и удалённый рабочий стол.</li><li><b>Вкладки терминала — одной строкой.</b> Переключение одним касанием, «+» открывает ещё один терминал того же сервера.</li><li><b>Клавиатура Mac</b> — в цветах приложения, клавиши крупнее. Проведите пальцем по пробелу, чтобы двигать курсор. Стрелки под терминалом видны всегда.</li><li><b>Исправлено:</b> клавиатура больше не остаётся над списком серверов после выхода из терминала.</li></ul>
+<p><b>Требования</b> — Android 12 и новее или Mac с Apple Silicon и macOS 26 и новее.</p>]]></description>
+      <enclosure url="https://github.com/kdanet/sshkipper-releases/releases/download/v0.10.0/SSHKipper.dmg" length="92419675" type="application/octet-stream" sparkle:edSignature="TZagmAexHwVcrrfk7xz/lxxNyyJwVCS3zaUZDm9MD0xHEYhbOTLEU+V3MBC3Wdk0+tdZjA5KsQVbQdk/J4ATBQ=="/>
+    </item>
+    <item>
       <title>0.9.0</title>
       <pubDate>Fri, 01 Jan 2027 22:43:47 GMT</pubDate>
       <sparkle:version>4539</sparkle:version>
@@ -568,6 +587,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 4r4tF2TRhgNUbQDY101iVsRp2RKqPN/XOPHTtLtqUNONfrxR0+gCrjHvZv/5xJAfU8iCGgfBFt5HaZ0RgEJMDA==
-length: 195808
+edSignature: ckMb8NhCT2uyoigVUbEBfHRFtY0i9k1lf8atA7nQkYSoyUc6o839O8633zA4/PmDc30g3P7aYivj7KCT/65xBA==
+length: 201884
 -->
